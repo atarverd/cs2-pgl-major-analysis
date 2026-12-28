@@ -9,3 +9,5 @@ data/receiver.log
 data/_answer_key/
 
 scraper/_probe*.js
+
+.DS_Store
