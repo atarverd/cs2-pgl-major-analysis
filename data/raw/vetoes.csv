@@ -1,0 +1,750 @@
+match_id,step,team_name,action,map_name,raw_text
+2400494,1,Imperial,removed,Ancient,1. Imperial removed Ancient
+2400494,2,Imperial,removed,Inferno,2. Imperial removed Inferno
+2400494,3,HEROIC,removed,Anubis,3. HEROIC removed Anubis
+2400494,4,HEROIC,removed,Cache,4. HEROIC removed Cache
+2400494,5,HEROIC,removed,Dust2,5. HEROIC removed Dust2
+2400494,6,Imperial,removed,Nuke,6. Imperial removed Nuke
+2400494,7,,left over,Mirage,7. Mirage was left over
+2400495,1,Lynn Vision,removed,Mirage,1. Lynn Vision removed Mirage
+2400495,2,Lynn Vision,removed,Nuke,2. Lynn Vision removed Nuke
+2400495,3,9z,removed,Anubis,3. 9z removed Anubis
+2400495,4,9z,removed,Dust2,4. 9z removed Dust2
+2400495,5,9z,removed,Ancient,5. 9z removed Ancient
+2400495,6,Lynn Vision,removed,Cache,6. Lynn Vision removed Cache
+2400495,7,,left over,Inferno,7. Inferno was left over
+2400496,1,M80,removed,Nuke,1. M80 removed Nuke
+2400496,2,M80,removed,Ancient,2. M80 removed Ancient
+2400496,3,Ninjas in Pyjamas,removed,Anubis,3. Ninjas in Pyjamas removed Anubis
+2400496,4,Ninjas in Pyjamas,removed,Cache,4. Ninjas in Pyjamas removed Cache
+2400496,5,Ninjas in Pyjamas,removed,Inferno,5. Ninjas in Pyjamas removed Inferno
+2400496,6,M80,removed,Dust2,6. M80 removed Dust2
+2400496,7,,left over,Mirage,7. Mirage was left over
+2400497,1,Chinggis Warriors,removed,Anubis,1. Chinggis Warriors removed Anubis
+2400497,2,Chinggis Warriors,removed,Inferno,2. Chinggis Warriors removed Inferno
+2400497,3,100 Thieves,removed,Ancient,3. 100 Thieves removed Ancient
+2400497,4,100 Thieves,removed,Nuke,4. 100 Thieves removed Nuke
+2400497,5,100 Thieves,removed,Cache,5. 100 Thieves removed Cache
+2400497,6,Chinggis Warriors,removed,Mirage,6. Chinggis Warriors removed Mirage
+2400497,7,,left over,Dust2,7. Dust2 was left over
+2400498,1,BC.Game,removed,Anubis,1. BC.Game removed Anubis
+2400498,2,BC.Game,removed,Inferno,2. BC.Game removed Inferno
+2400498,3,Liquid,removed,Ancient,3. Liquid removed Ancient
+2400498,4,Liquid,removed,Dust2,4. Liquid removed Dust2
+2400498,5,Liquid,removed,Cache,5. Liquid removed Cache
+2400498,6,BC.Game,removed,Mirage,6. BC.Game removed Mirage
+2400498,7,,left over,Nuke,7. Nuke was left over
+2400499,1,DENDELE,removed,Dust2,1. DENDELE removed Dust2
+2400499,2,DENDELE,removed,Cache,2. DENDELE removed Cache
+2400499,3,PARIVISION,removed,Nuke,3. PARIVISION removed Nuke
+2400499,4,PARIVISION,removed,Mirage,4. PARIVISION removed Mirage
+2400499,5,PARIVISION,removed,Anubis,5. PARIVISION removed Anubis
+2400499,6,DENDELE,removed,Inferno,6. DENDELE removed Inferno
+2400499,7,,left over,Ancient,7. Ancient was left over
+2400500,1,Wildcard,removed,Ancient,1. Wildcard removed Ancient
+2400500,2,Wildcard,removed,Mirage,2. Wildcard removed Mirage
+2400500,3,FaZe,removed,Inferno,3. FaZe removed Inferno
+2400500,4,FaZe,removed,Anubis,4. FaZe removed Anubis
+2400500,5,FaZe,removed,Dust2,5. FaZe removed Dust2
+2400500,6,Wildcard,removed,Cache,6. Wildcard removed Cache
+2400500,7,,left over,Nuke,7. Nuke was left over
+2400501,1,FlyQuest,removed,Ancient,1. FlyQuest removed Ancient
+2400501,2,FlyQuest,removed,Mirage,2. FlyQuest removed Mirage
+2400501,3,Eternal Fire,removed,Inferno,3. Eternal Fire removed Inferno
+2400501,4,Eternal Fire,removed,Nuke,4. Eternal Fire removed Nuke
+2400501,5,Eternal Fire,removed,Anubis,5. Eternal Fire removed Anubis
+2400501,6,FlyQuest,removed,Cache,6. FlyQuest removed Cache
+2400501,7,,left over,Dust2,7. Dust2 was left over
+2400557,1,Lynn Vision,removed,Mirage,1. Lynn Vision removed Mirage
+2400557,2,Lynn Vision,removed,Nuke,2. Lynn Vision removed Nuke
+2400557,3,Ninjas in Pyjamas,removed,Anubis,3. Ninjas in Pyjamas removed Anubis
+2400557,4,Ninjas in Pyjamas,removed,Dust2,4. Ninjas in Pyjamas removed Dust2
+2400557,5,Ninjas in Pyjamas,removed,Inferno,5. Ninjas in Pyjamas removed Inferno
+2400557,6,Lynn Vision,removed,Cache,6. Lynn Vision removed Cache
+2400557,7,,left over,Ancient,7. Ancient was left over
+2400558,1,Chinggis Warriors,removed,Cache,1. Chinggis Warriors removed Cache
+2400558,2,Chinggis Warriors,removed,Mirage,2. Chinggis Warriors removed Mirage
+2400558,3,HEROIC,removed,Anubis,3. HEROIC removed Anubis
+2400558,4,HEROIC,removed,Dust2,4. HEROIC removed Dust2
+2400558,5,HEROIC,removed,Inferno,5. HEROIC removed Inferno
+2400558,6,Chinggis Warriors,removed,Ancient,6. Chinggis Warriors removed Ancient
+2400558,7,,left over,Nuke,7. Nuke was left over
+2400559,1,Imperial,removed,Ancient,1. Imperial removed Ancient
+2400559,2,Imperial,removed,Dust2,2. Imperial removed Dust2
+2400559,3,100 Thieves,removed,Mirage,3. 100 Thieves removed Mirage
+2400559,4,100 Thieves,removed,Cache,4. 100 Thieves removed Cache
+2400559,5,100 Thieves,removed,Inferno,5. 100 Thieves removed Inferno
+2400559,6,Imperial,removed,Anubis,6. Imperial removed Anubis
+2400559,7,,left over,Nuke,7. Nuke was left over
+2400560,1,M80,removed,Nuke,1. M80 removed Nuke
+2400560,2,M80,removed,Dust2,2. M80 removed Dust2
+2400560,3,9z,removed,Anubis,3. 9z removed Anubis
+2400560,4,9z,removed,Cache,4. 9z removed Cache
+2400560,5,9z,removed,Inferno,5. 9z removed Inferno
+2400560,6,M80,removed,Ancient,6. M80 removed Ancient
+2400560,7,,left over,Mirage,7. Mirage was left over
+2400561,1,FlyQuest,removed,Ancient,1. FlyQuest removed Ancient
+2400561,2,FlyQuest,removed,Mirage,2. FlyQuest removed Mirage
+2400561,3,PARIVISION,removed,Anubis,3. PARIVISION removed Anubis
+2400561,4,PARIVISION,removed,Nuke,4. PARIVISION removed Nuke
+2400561,5,PARIVISION,removed,Cache,5. PARIVISION removed Cache
+2400561,6,FlyQuest,removed,Inferno,6. FlyQuest removed Inferno
+2400561,7,,left over,Dust2,7. Dust2 was left over
+2400562,1,DENDELE,removed,Dust2,1. DENDELE removed Dust2
+2400562,2,DENDELE,removed,Cache,2. DENDELE removed Cache
+2400562,3,Eternal Fire,removed,Nuke,3. Eternal Fire removed Nuke
+2400562,4,Eternal Fire,removed,Inferno,4. Eternal Fire removed Inferno
+2400562,5,Eternal Fire,removed,Mirage,5. Eternal Fire removed Mirage
+2400562,6,DENDELE,removed,Ancient,6. DENDELE removed Ancient
+2400562,7,,left over,Anubis,7. Anubis was left over
+2400563,1,Wildcard,removed,Ancient,1. Wildcard removed Ancient
+2400563,2,Wildcard,removed,Inferno,2. Wildcard removed Inferno
+2400563,3,Liquid,removed,Dust2,3. Liquid removed Dust2
+2400563,4,Liquid,removed,Cache,4. Liquid removed Cache
+2400563,5,Liquid,removed,Nuke,5. Liquid removed Nuke
+2400563,6,Wildcard,removed,Anubis,6. Wildcard removed Anubis
+2400563,7,,left over,Mirage,7. Mirage was left over
+2400564,1,BC.Game,removed,Anubis,1. BC.Game removed Anubis
+2400564,2,BC.Game,removed,Nuke,2. BC.Game removed Nuke
+2400564,3,FaZe,removed,Inferno,3. FaZe removed Inferno
+2400564,4,FaZe,removed,Dust2,4. FaZe removed Dust2
+2400564,5,FaZe,removed,Cache,5. FaZe removed Cache
+2400564,6,BC.Game,removed,Ancient,6. BC.Game removed Ancient
+2400564,7,,left over,Mirage,7. Mirage was left over
+2400565,1,M80,removed,Nuke,1. M80 removed Nuke
+2400565,2,M80,removed,Ancient,2. M80 removed Ancient
+2400565,3,HEROIC,removed,Anubis,3. HEROIC removed Anubis
+2400565,4,HEROIC,removed,Cache,4. HEROIC removed Cache
+2400565,5,HEROIC,removed,Mirage,5. HEROIC removed Mirage
+2400565,6,M80,removed,Dust2,6. M80 removed Dust2
+2400565,7,,left over,Inferno,7. Inferno was left over
+2400566,1,100 Thieves,removed,Ancient,1. 100 Thieves removed Ancient
+2400566,2,100 Thieves,removed,Cache,2. 100 Thieves removed Cache
+2400566,3,Eternal Fire,removed,Nuke,3. Eternal Fire removed Nuke
+2400566,4,Eternal Fire,removed,Inferno,4. Eternal Fire removed Inferno
+2400566,5,Eternal Fire,removed,Dust2,5. Eternal Fire removed Dust2
+2400566,6,100 Thieves,removed,Anubis,6. 100 Thieves removed Anubis
+2400566,7,,left over,Mirage,7. Mirage was left over
+2400567,1,FaZe,removed,Inferno,1. FaZe removed Inferno
+2400567,2,FaZe,removed,Ancient,2. FaZe removed Ancient
+2400567,3,PARIVISION,removed,Mirage,3. PARIVISION removed Mirage
+2400567,4,PARIVISION,removed,Nuke,4. PARIVISION removed Nuke
+2400567,5,PARIVISION,removed,Cache,5. PARIVISION removed Cache
+2400567,6,FaZe,removed,Dust2,6. FaZe removed Dust2
+2400567,7,,left over,Anubis,7. Anubis was left over
+2400568,1,Lynn Vision,removed,Mirage,1. Lynn Vision removed Mirage
+2400568,2,Lynn Vision,removed,Nuke,2. Lynn Vision removed Nuke
+2400568,3,Wildcard,removed,Ancient,3. Wildcard removed Ancient
+2400568,4,Wildcard,removed,Inferno,4. Wildcard removed Inferno
+2400568,5,Wildcard,removed,Anubis,5. Wildcard removed Anubis
+2400568,6,Lynn Vision,removed,Cache,6. Lynn Vision removed Cache
+2400568,7,,left over,Dust2,7. Dust2 was left over
+2400569,1,FlyQuest,removed,Mirage,1. FlyQuest removed Mirage
+2400569,2,Imperial,removed,Ancient,2. Imperial removed Ancient
+2400569,3,FlyQuest,picked,Dust2,3. FlyQuest picked Dust2
+2400569,4,Imperial,picked,Cache,4. Imperial picked Cache
+2400569,5,Imperial,removed,Anubis,5. Imperial removed Anubis
+2400569,6,FlyQuest,removed,Nuke,6. FlyQuest removed Nuke
+2400569,7,,left over,Inferno,7. Inferno was left over
+2400570,1,DENDELE,removed,Dust2,1. DENDELE removed Dust2
+2400570,2,9z,removed,Anubis,2. 9z removed Anubis
+2400570,3,DENDELE,picked,Mirage,3. DENDELE picked Mirage
+2400570,4,9z,picked,Cache,4. 9z picked Cache
+2400570,5,9z,removed,Inferno,5. 9z removed Inferno
+2400570,6,DENDELE,removed,Ancient,6. DENDELE removed Ancient
+2400570,7,,left over,Nuke,7. Nuke was left over
+2400571,1,Liquid,removed,Dust2,1. Liquid removed Dust2
+2400571,2,Ninjas in Pyjamas,removed,Anubis,2. Ninjas in Pyjamas removed Anubis
+2400571,3,Liquid,picked,Inferno,3. Liquid picked Inferno
+2400571,4,Ninjas in Pyjamas,picked,Ancient,4. Ninjas in Pyjamas picked Ancient
+2400571,5,Ninjas in Pyjamas,removed,Mirage,5. Ninjas in Pyjamas removed Mirage
+2400571,6,Liquid,removed,Cache,6. Liquid removed Cache
+2400571,7,,left over,Nuke,7. Nuke was left over
+2400572,1,Chinggis Warriors,removed,Cache,1. Chinggis Warriors removed Cache
+2400572,2,BC.Game,removed,Anubis,2. BC.Game removed Anubis
+2400572,3,Chinggis Warriors,picked,Ancient,3. Chinggis Warriors picked Ancient
+2400572,4,BC.Game,picked,Dust2,4. BC.Game picked Dust2
+2400572,5,BC.Game,removed,Inferno,5. BC.Game removed Inferno
+2400572,6,Chinggis Warriors,removed,Mirage,6. Chinggis Warriors removed Mirage
+2400572,7,,left over,Nuke,7. Nuke was left over
+2400573,1,Eternal Fire,removed,Inferno,1. Eternal Fire removed Inferno
+2400573,2,M80,removed,Ancient,2. M80 removed Ancient
+2400573,3,Eternal Fire,picked,Dust2,3. Eternal Fire picked Dust2
+2400573,4,M80,picked,Anubis,4. M80 picked Anubis
+2400573,5,M80,removed,Nuke,5. M80 removed Nuke
+2400573,6,Eternal Fire,removed,Mirage,6. Eternal Fire removed Mirage
+2400573,7,,left over,Cache,7. Cache was left over
+2400574,1,FaZe,removed,Inferno,1. FaZe removed Inferno
+2400574,2,HEROIC,removed,Anubis,2. HEROIC removed Anubis
+2400574,3,FaZe,picked,Mirage,3. FaZe picked Mirage
+2400574,4,HEROIC,picked,Ancient,4. HEROIC picked Ancient
+2400574,5,HEROIC,removed,Cache,5. HEROIC removed Cache
+2400574,6,FaZe,removed,Dust2,6. FaZe removed Dust2
+2400574,7,,left over,Nuke,7. Nuke was left over
+2400575,1,PARIVISION,removed,Nuke,1. PARIVISION removed Nuke
+2400575,2,Lynn Vision,removed,Mirage,2. Lynn Vision removed Mirage
+2400575,3,PARIVISION,picked,Ancient,3. PARIVISION picked Ancient
+2400575,4,Lynn Vision,picked,Dust2,4. Lynn Vision picked Dust2
+2400575,5,Lynn Vision,removed,Anubis,5. Lynn Vision removed Anubis
+2400575,6,PARIVISION,removed,Cache,6. PARIVISION removed Cache
+2400575,7,,left over,Inferno,7. Inferno was left over
+2400576,1,9z,removed,Anubis,1. 9z removed Anubis
+2400576,2,100 Thieves,removed,Cache,2. 100 Thieves removed Cache
+2400576,3,9z,picked,Nuke,3. 9z picked Nuke
+2400576,4,100 Thieves,picked,Dust2,4. 100 Thieves picked Dust2
+2400576,5,100 Thieves,removed,Mirage,5. 100 Thieves removed Mirage
+2400576,6,9z,removed,Inferno,6. 9z removed Inferno
+2400576,7,,left over,Ancient,7. Ancient was left over
+2400577,1,Liquid,removed,Dust2,1. Liquid removed Dust2
+2400577,2,Imperial,removed,Ancient,2. Imperial removed Ancient
+2400577,3,Liquid,picked,Anubis,3. Liquid picked Anubis
+2400577,4,Imperial,picked,Cache,4. Imperial picked Cache
+2400577,5,Imperial,removed,Inferno,5. Imperial removed Inferno
+2400577,6,Liquid,removed,Nuke,6. Liquid removed Nuke
+2400577,7,,left over,Mirage,7. Mirage was left over
+2400578,1,Chinggis Warriors,removed,Anubis,1. Chinggis Warriors removed Anubis
+2400578,2,Wildcard,removed,Ancient,2. Wildcard removed Ancient
+2400578,3,Chinggis Warriors,picked,Dust2,3. Chinggis Warriors picked Dust2
+2400578,4,Wildcard,picked,Cache,4. Wildcard picked Cache
+2400578,5,Wildcard,removed,Inferno,5. Wildcard removed Inferno
+2400578,6,Chinggis Warriors,removed,Mirage,6. Chinggis Warriors removed Mirage
+2400578,7,,left over,Nuke,7. Nuke was left over
+2400579,1,HEROIC,removed,Anubis,1. HEROIC removed Anubis
+2400579,2,Lynn Vision,removed,Mirage,2. Lynn Vision removed Mirage
+2400579,3,HEROIC,picked,Nuke,3. HEROIC picked Nuke
+2400579,4,Lynn Vision,picked,Dust2,4. Lynn Vision picked Dust2
+2400579,5,Lynn Vision,removed,Cache,5. Lynn Vision removed Cache
+2400579,6,HEROIC,removed,Inferno,6. HEROIC removed Inferno
+2400579,7,,left over,Ancient,7. Ancient was left over
+2400580,1,Wildcard,removed,Ancient,1. Wildcard removed Ancient
+2400580,2,Imperial,removed,Nuke,2. Imperial removed Nuke
+2400580,3,Wildcard,picked,Dust2,3. Wildcard picked Dust2
+2400580,4,Imperial,picked,Mirage,4. Imperial picked Mirage
+2400580,5,Imperial,removed,Anubis,5. Imperial removed Anubis
+2400580,6,Wildcard,removed,Inferno,6. Wildcard removed Inferno
+2400580,7,,left over,Cache,7. Cache was left over
+2400581,1,100 Thieves,removed,Cache,1. 100 Thieves removed Cache
+2400581,2,M80,removed,Nuke,2. M80 removed Nuke
+2400581,3,100 Thieves,picked,Dust2,3. 100 Thieves picked Dust2
+2400581,4,M80,picked,Inferno,4. M80 picked Inferno
+2400581,5,M80,removed,Ancient,5. M80 removed Ancient
+2400581,6,100 Thieves,removed,Anubis,6. 100 Thieves removed Anubis
+2400581,7,,left over,Mirage,7. Mirage was left over
+2400582,1,FlyQuest,removed,Ancient,1. FlyQuest removed Ancient
+2400582,2,FlyQuest,removed,Mirage,2. FlyQuest removed Mirage
+2400582,3,FUT,removed,Dust2,3. FUT removed Dust2
+2400582,4,FUT,removed,Anubis,4. FUT removed Anubis
+2400582,5,FUT,removed,Inferno,5. FUT removed Inferno
+2400582,6,FlyQuest,removed,Nuke,6. FlyQuest removed Nuke
+2400582,7,,left over,Cache,7. Cache was left over
+2400583,1,Lynn Vision,removed,Mirage,1. Lynn Vision removed Mirage
+2400583,2,Lynn Vision,removed,Ancient,2. Lynn Vision removed Ancient
+2400583,3,The MongolZ,removed,Anubis,3. The MongolZ removed Anubis
+2400583,4,The MongolZ,removed,Cache,4. The MongolZ removed Cache
+2400583,5,The MongolZ,removed,Dust2,5. The MongolZ removed Dust2
+2400583,6,Lynn Vision,removed,Nuke,6. Lynn Vision removed Nuke
+2400583,7,,left over,Inferno,7. Inferno was left over
+2400584,1,Imperial,removed,Ancient,1. Imperial removed Ancient
+2400584,2,Imperial,removed,Dust2,2. Imperial removed Dust2
+2400584,3,Astralis,removed,Anubis,3. Astralis removed Anubis
+2400584,4,Astralis,removed,Mirage,4. Astralis removed Mirage
+2400584,5,Astralis,removed,Nuke,5. Astralis removed Nuke
+2400584,6,Imperial,removed,Cache,6. Imperial removed Cache
+2400584,7,,left over,Inferno,7. Inferno was left over
+2400585,1,Ninjas in Pyjamas,removed,Anubis,1. Ninjas in Pyjamas removed Anubis
+2400585,2,Ninjas in Pyjamas,removed,Dust2,2. Ninjas in Pyjamas removed Dust2
+2400585,3,Nemiga,removed,Inferno,3. Nemiga removed Inferno
+2400585,4,Nemiga,removed,Ancient,4. Nemiga removed Ancient
+2400585,5,Nemiga,removed,Nuke,5. Nemiga removed Nuke
+2400585,6,Ninjas in Pyjamas,removed,Cache,6. Ninjas in Pyjamas removed Cache
+2400585,7,,left over,Mirage,7. Mirage was left over
+2400586,1,Liquid,removed,Ancient,1. Liquid removed Ancient
+2400586,2,Liquid,removed,Dust2,2. Liquid removed Dust2
+2400586,3,G2,removed,Nuke,3. G2 removed Nuke
+2400586,4,G2,removed,Cache,4. G2 removed Cache
+2400586,5,G2,removed,Anubis,5. G2 removed Anubis
+2400586,6,Liquid,removed,Inferno,6. Liquid removed Inferno
+2400586,7,,left over,Mirage,7. Mirage was left over
+2400587,1,1win,removed,Ancient,1. 1win removed Ancient
+2400587,2,1win,removed,Anubis,2. 1win removed Anubis
+2400587,3,Eternal Fire,removed,Inferno,3. Eternal Fire removed Inferno
+2400587,4,Eternal Fire,removed,Mirage,4. Eternal Fire removed Mirage
+2400587,5,Eternal Fire,removed,Dust2,5. Eternal Fire removed Dust2
+2400587,6,1win,removed,Nuke,6. 1win removed Nuke
+2400587,7,,left over,Cache,7. Cache was left over
+2400588,1,PARIVISION,removed,Nuke,1. PARIVISION removed Nuke
+2400588,2,PARIVISION,removed,Cache,2. PARIVISION removed Cache
+2400588,3,Natus Vincere,removed,Dust2,3. Natus Vincere removed Dust2
+2400588,4,Natus Vincere,removed,Anubis,4. Natus Vincere removed Anubis
+2400588,5,Natus Vincere,removed,Inferno,5. Natus Vincere removed Inferno
+2400588,6,PARIVISION,removed,Mirage,6. PARIVISION removed Mirage
+2400588,7,,left over,Ancient,7. Ancient was left over
+2400589,1,100 Thieves,removed,Nuke,1. 100 Thieves removed Nuke
+2400589,2,100 Thieves,removed,Inferno,2. 100 Thieves removed Inferno
+2400589,3,MIBR,removed,Dust2,3. MIBR removed Dust2
+2400589,4,MIBR,removed,Ancient,4. MIBR removed Ancient
+2400589,5,MIBR,removed,Mirage,5. MIBR removed Mirage
+2400589,6,100 Thieves,removed,Anubis,6. 100 Thieves removed Anubis
+2400589,7,,left over,Cache,7. Cache was left over
+2400590,1,Ninjas in Pyjamas,removed,Anubis,1. Ninjas in Pyjamas removed Anubis
+2400590,2,Ninjas in Pyjamas,removed,Inferno,2. Ninjas in Pyjamas removed Inferno
+2400590,3,G2,removed,Nuke,3. G2 removed Nuke
+2400590,4,G2,removed,Cache,4. G2 removed Cache
+2400590,5,G2,removed,Mirage,5. G2 removed Mirage
+2400590,6,Ninjas in Pyjamas,removed,Dust2,6. Ninjas in Pyjamas removed Dust2
+2400590,7,,left over,Ancient,7. Ancient was left over
+2400591,1,Lynn Vision,removed,Mirage,1. Lynn Vision removed Mirage
+2400591,2,Lynn Vision,removed,Cache,2. Lynn Vision removed Cache
+2400591,3,Nemiga,removed,Dust2,3. Nemiga removed Dust2
+2400591,4,Nemiga,removed,Inferno,4. Nemiga removed Inferno
+2400591,5,Nemiga,removed,Nuke,5. Nemiga removed Nuke
+2400591,6,Lynn Vision,removed,Anubis,6. Lynn Vision removed Anubis
+2400591,7,,left over,Ancient,7. Ancient was left over
+2400592,1,The MongolZ,removed,Anubis,1. The MongolZ removed Anubis
+2400592,2,The MongolZ,removed,Dust2,2. The MongolZ removed Dust2
+2400592,3,1win,removed,Nuke,3. 1win removed Nuke
+2400592,4,1win,removed,Inferno,4. 1win removed Inferno
+2400592,5,1win,removed,Ancient,5. 1win removed Ancient
+2400592,6,The MongolZ,removed,Cache,6. The MongolZ removed Cache
+2400592,7,,left over,Mirage,7. Mirage was left over
+2400593,1,Eternal Fire,removed,Nuke,1. Eternal Fire removed Nuke
+2400593,2,Eternal Fire,removed,Inferno,2. Eternal Fire removed Inferno
+2400593,3,Liquid,removed,Ancient,3. Liquid removed Ancient
+2400593,4,Liquid,removed,Dust2,4. Liquid removed Dust2
+2400593,5,Liquid,removed,Cache,5. Liquid removed Cache
+2400593,6,Eternal Fire,removed,Mirage,6. Eternal Fire removed Mirage
+2400593,7,,left over,Anubis,7. Anubis was left over
+2400594,1,100 Thieves,removed,Mirage,1. 100 Thieves removed Mirage
+2400594,2,100 Thieves,removed,Ancient,2. 100 Thieves removed Ancient
+2400594,3,FUT,removed,Dust2,3. FUT removed Dust2
+2400594,4,FUT,removed,Anubis,4. FUT removed Anubis
+2400594,5,FUT,removed,Inferno,5. FUT removed Inferno
+2400594,6,100 Thieves,removed,Nuke,6. 100 Thieves removed Nuke
+2400594,7,,left over,Cache,7. Cache was left over
+2400595,1,Imperial,removed,Ancient,1. Imperial removed Ancient
+2400595,2,Imperial,removed,Anubis,2. Imperial removed Anubis
+2400595,3,MIBR,removed,Dust2,3. MIBR removed Dust2
+2400595,4,MIBR,removed,Cache,4. MIBR removed Cache
+2400595,5,MIBR,removed,Nuke,5. MIBR removed Nuke
+2400595,6,Imperial,removed,Inferno,6. Imperial removed Inferno
+2400595,7,,left over,Mirage,7. Mirage was left over
+2400596,1,Astralis,removed,Anubis,1. Astralis removed Anubis
+2400596,2,Astralis,removed,Mirage,2. Astralis removed Mirage
+2400596,3,Natus Vincere,removed,Dust2,3. Natus Vincere removed Dust2
+2400596,4,Natus Vincere,removed,Nuke,4. Natus Vincere removed Nuke
+2400596,5,Natus Vincere,removed,Cache,5. Natus Vincere removed Cache
+2400596,6,Astralis,removed,Inferno,6. Astralis removed Inferno
+2400596,7,,left over,Ancient,7. Ancient was left over
+2400597,1,PARIVISION,removed,Nuke,1. PARIVISION removed Nuke
+2400597,2,PARIVISION,removed,Dust2,2. PARIVISION removed Dust2
+2400597,3,FlyQuest,removed,Ancient,3. FlyQuest removed Ancient
+2400597,4,FlyQuest,removed,Mirage,4. FlyQuest removed Mirage
+2400597,5,FlyQuest,removed,Anubis,5. FlyQuest removed Anubis
+2400597,6,PARIVISION,removed,Cache,6. PARIVISION removed Cache
+2400597,7,,left over,Inferno,7. Inferno was left over
+2400598,1,Nemiga,removed,Inferno,1. Nemiga removed Inferno
+2400598,2,Nemiga,removed,Dust2,2. Nemiga removed Dust2
+2400598,3,100 Thieves,removed,Ancient,3. 100 Thieves removed Ancient
+2400598,4,100 Thieves,removed,Cache,4. 100 Thieves removed Cache
+2400598,5,100 Thieves,removed,Anubis,5. 100 Thieves removed Anubis
+2400598,6,Nemiga,removed,Mirage,6. Nemiga removed Mirage
+2400598,7,,left over,Nuke,7. Nuke was left over
+2400599,1,MIBR,removed,Dust2,1. MIBR removed Dust2
+2400599,2,MIBR,removed,Ancient,2. MIBR removed Ancient
+2400599,3,Ninjas in Pyjamas,removed,Anubis,3. Ninjas in Pyjamas removed Anubis
+2400599,4,Ninjas in Pyjamas,removed,Inferno,4. Ninjas in Pyjamas removed Inferno
+2400599,5,Ninjas in Pyjamas,removed,Cache,5. Ninjas in Pyjamas removed Cache
+2400599,6,MIBR,removed,Mirage,6. MIBR removed Mirage
+2400599,7,,left over,Nuke,7. Nuke was left over
+2400600,1,Liquid,removed,Ancient,1. Liquid removed Ancient
+2400600,2,Liquid,removed,Cache,2. Liquid removed Cache
+2400600,3,Natus Vincere,removed,Nuke,3. Natus Vincere removed Nuke
+2400600,4,Natus Vincere,removed,Anubis,4. Natus Vincere removed Anubis
+2400600,5,Natus Vincere,removed,Inferno,5. Natus Vincere removed Inferno
+2400600,6,Liquid,removed,Dust2,6. Liquid removed Dust2
+2400600,7,,left over,Mirage,7. Mirage was left over
+2400601,1,FlyQuest,removed,Ancient,1. FlyQuest removed Ancient
+2400601,2,FlyQuest,removed,Mirage,2. FlyQuest removed Mirage
+2400601,3,The MongolZ,removed,Anubis,3. The MongolZ removed Anubis
+2400601,4,The MongolZ,removed,Cache,4. The MongolZ removed Cache
+2400601,5,The MongolZ,removed,Dust2,5. The MongolZ removed Dust2
+2400601,6,FlyQuest,removed,Nuke,6. FlyQuest removed Nuke
+2400601,7,,left over,Inferno,7. Inferno was left over
+2400602,1,1win,removed,Nuke,1. 1win removed Nuke
+2400602,2,G2,removed,Cache,2. G2 removed Cache
+2400602,3,1win,picked,Dust2,3. 1win picked Dust2
+2400602,4,G2,picked,Inferno,4. G2 picked Inferno
+2400602,5,G2,removed,Anubis,5. G2 removed Anubis
+2400602,6,1win,removed,Ancient,6. 1win removed Ancient
+2400602,7,,left over,Mirage,7. Mirage was left over
+2400603,1,Eternal Fire,removed,Nuke,1. Eternal Fire removed Nuke
+2400603,2,Lynn Vision,removed,Mirage,2. Lynn Vision removed Mirage
+2400603,3,Eternal Fire,picked,Ancient,3. Eternal Fire picked Ancient
+2400603,4,Lynn Vision,picked,Dust2,4. Lynn Vision picked Dust2
+2400603,5,Lynn Vision,removed,Anubis,5. Lynn Vision removed Anubis
+2400603,6,Eternal Fire,removed,Inferno,6. Eternal Fire removed Inferno
+2400603,7,,left over,Cache,7. Cache was left over
+2400604,1,Astralis,removed,Anubis,1. Astralis removed Anubis
+2400604,2,FUT,removed,Inferno,2. FUT removed Inferno
+2400604,3,Astralis,picked,Dust2,3. Astralis picked Dust2
+2400604,4,FUT,picked,Mirage,4. FUT picked Mirage
+2400604,5,FUT,removed,Cache,5. FUT removed Cache
+2400604,6,Astralis,removed,Nuke,6. Astralis removed Nuke
+2400604,7,,left over,Ancient,7. Ancient was left over
+2400605,1,PARIVISION,removed,Nuke,1. PARIVISION removed Nuke
+2400605,2,Imperial,removed,Ancient,2. Imperial removed Ancient
+2400605,3,PARIVISION,picked,Dust2,3. PARIVISION picked Dust2
+2400605,4,Imperial,picked,Cache,4. Imperial picked Cache
+2400605,5,Imperial,removed,Anubis,5. Imperial removed Anubis
+2400605,6,PARIVISION,removed,Mirage,6. PARIVISION removed Mirage
+2400605,7,,left over,Inferno,7. Inferno was left over
+2400606,1,Nemiga,removed,Inferno,1. Nemiga removed Inferno
+2400606,2,1win,removed,Nuke,2. 1win removed Nuke
+2400606,3,Nemiga,picked,Ancient,3. Nemiga picked Ancient
+2400606,4,1win,picked,Cache,4. 1win picked Cache
+2400606,5,1win,removed,Anubis,5. 1win removed Anubis
+2400606,6,Nemiga,removed,Mirage,6. Nemiga removed Mirage
+2400606,7,,left over,Dust2,7. Dust2 was left over
+2400607,1,MIBR,removed,Dust2,1. MIBR removed Dust2
+2400607,2,Liquid,removed,Ancient,2. Liquid removed Ancient
+2400607,3,MIBR,picked,Cache,3. MIBR picked Cache
+2400607,4,Liquid,picked,Anubis,4. Liquid picked Anubis
+2400607,5,Liquid,removed,Inferno,5. Liquid removed Inferno
+2400607,6,MIBR,removed,Nuke,6. MIBR removed Nuke
+2400607,7,,left over,Mirage,7. Mirage was left over
+2400608,1,The MongolZ,removed,Anubis,1. The MongolZ removed Anubis
+2400608,2,Astralis,removed,Mirage,2. Astralis removed Mirage
+2400608,3,The MongolZ,picked,Inferno,3. The MongolZ picked Inferno
+2400608,4,Astralis,picked,Ancient,4. Astralis picked Ancient
+2400608,5,Astralis,removed,Nuke,5. Astralis removed Nuke
+2400608,6,The MongolZ,removed,Dust2,6. The MongolZ removed Dust2
+2400608,7,,left over,Cache,7. Cache was left over
+2400609,1,Eternal Fire,removed,Nuke,1. Eternal Fire removed Nuke
+2400609,2,FlyQuest,removed,Mirage,2. FlyQuest removed Mirage
+2400609,3,Eternal Fire,picked,Ancient,3. Eternal Fire picked Ancient
+2400609,4,FlyQuest,picked,Inferno,4. FlyQuest picked Inferno
+2400609,5,FlyQuest,removed,Cache,5. FlyQuest removed Cache
+2400609,6,Eternal Fire,removed,Dust2,6. Eternal Fire removed Dust2
+2400609,7,,left over,Anubis,7. Anubis was left over
+2400610,1,Natus Vincere,removed,Nuke,1. Natus Vincere removed Nuke
+2400610,2,Ninjas in Pyjamas,removed,Anubis,2. Ninjas in Pyjamas removed Anubis
+2400610,3,Natus Vincere,picked,Inferno,3. Natus Vincere picked Inferno
+2400610,4,Ninjas in Pyjamas,picked,Mirage,4. Ninjas in Pyjamas picked Mirage
+2400610,5,Ninjas in Pyjamas,removed,Dust2,5. Ninjas in Pyjamas removed Dust2
+2400610,6,Natus Vincere,removed,Cache,6. Natus Vincere removed Cache
+2400610,7,,left over,Ancient,7. Ancient was left over
+2400611,1,PARIVISION,removed,Nuke,1. PARIVISION removed Nuke
+2400611,2,100 Thieves,removed,Ancient,2. 100 Thieves removed Ancient
+2400611,3,PARIVISION,picked,Inferno,3. PARIVISION picked Inferno
+2400611,4,100 Thieves,picked,Dust2,4. 100 Thieves picked Dust2
+2400611,5,100 Thieves,removed,Anubis,5. 100 Thieves removed Anubis
+2400611,6,PARIVISION,removed,Cache,6. PARIVISION removed Cache
+2400611,7,,left over,Mirage,7. Mirage was left over
+2400612,1,MIBR,removed,Dust2,1. MIBR removed Dust2
+2400612,2,Nemiga,removed,Inferno,2. Nemiga removed Inferno
+2400612,3,MIBR,picked,Anubis,3. MIBR picked Anubis
+2400612,4,Nemiga,picked,Ancient,4. Nemiga picked Ancient
+2400612,5,Nemiga,removed,Mirage,5. Nemiga removed Mirage
+2400612,6,MIBR,removed,Nuke,6. MIBR removed Nuke
+2400612,7,,left over,Cache,7. Cache was left over
+2400613,1,FlyQuest,removed,Mirage,1. FlyQuest removed Mirage
+2400613,2,100 Thieves,removed,Anubis,2. 100 Thieves removed Anubis
+2400613,3,FlyQuest,picked,Cache,3. FlyQuest picked Cache
+2400613,4,100 Thieves,picked,Dust2,4. 100 Thieves picked Dust2
+2400613,5,100 Thieves,removed,Nuke,5. 100 Thieves removed Nuke
+2400613,6,FlyQuest,removed,Inferno,6. FlyQuest removed Inferno
+2400613,7,,left over,Ancient,7. Ancient was left over
+2400614,1,Natus Vincere,removed,Dust2,1. Natus Vincere removed Dust2
+2400614,2,The MongolZ,removed,Anubis,2. The MongolZ removed Anubis
+2400614,3,Natus Vincere,picked,Cache,3. Natus Vincere picked Cache
+2400614,4,The MongolZ,picked,Nuke,4. The MongolZ picked Nuke
+2400614,5,The MongolZ,removed,Mirage,5. The MongolZ removed Mirage
+2400614,6,Natus Vincere,removed,Ancient,6. Natus Vincere removed Ancient
+2400614,7,,left over,Inferno,7. Inferno was left over
+2400756,1,100 Thieves,removed,Anubis,1. 100 Thieves removed Anubis
+2400756,2,Falcons,removed,Dust2,2. Falcons removed Dust2
+2400756,3,100 Thieves,picked,Cache,3. 100 Thieves picked Cache
+2400756,4,Falcons,picked,Mirage,4. Falcons picked Mirage
+2400756,5,Falcons,removed,Ancient,5. Falcons removed Ancient
+2400756,6,100 Thieves,removed,Inferno,6. 100 Thieves removed Inferno
+2400756,7,,left over,Nuke,7. Nuke was left over
+2400757,1,Nemiga,removed,Mirage,1. Nemiga removed Mirage
+2400757,2,BETBOOM,removed,Ancient,2. BETBOOM removed Ancient
+2400757,3,Nemiga,picked,Inferno,3. Nemiga picked Inferno
+2400757,4,BETBOOM,picked,Nuke,4. BETBOOM picked Nuke
+2400757,5,BETBOOM,removed,Cache,5. BETBOOM removed Cache
+2400757,6,Nemiga,removed,Anubis,6. Nemiga removed Anubis
+2400757,7,,left over,Dust2,7. Dust2 was left over
+2400758,1,Astralis,removed,Anubis,1. Astralis removed Anubis
+2400758,2,Spirit,removed,Inferno,2. Spirit removed Inferno
+2400758,3,Astralis,picked,Ancient,3. Astralis picked Ancient
+2400758,4,Spirit,picked,Mirage,4. Spirit picked Mirage
+2400758,5,Spirit,removed,Cache,5. Spirit removed Cache
+2400758,6,Astralis,removed,Dust2,6. Astralis removed Dust2
+2400758,7,,left over,Nuke,7. Nuke was left over
+2400759,1,FUT,removed,Inferno,1. FUT removed Inferno
+2400759,2,MOUZ,removed,Anubis,2. MOUZ removed Anubis
+2400759,3,FUT,picked,Ancient,3. FUT picked Ancient
+2400759,4,MOUZ,picked,Mirage,4. MOUZ picked Mirage
+2400759,5,MOUZ,removed,Cache,5. MOUZ removed Cache
+2400759,6,FUT,removed,Nuke,6. FUT removed Nuke
+2400759,7,,left over,Dust2,7. Dust2 was left over
+2400760,1,G2,removed,Cache,1. G2 removed Cache
+2400760,2,Vitality,removed,Ancient,2. Vitality removed Ancient
+2400760,3,G2,picked,Mirage,3. G2 picked Mirage
+2400760,4,Vitality,picked,Dust2,4. Vitality picked Dust2
+2400760,5,Vitality,removed,Anubis,5. Vitality removed Anubis
+2400760,6,G2,removed,Nuke,6. G2 removed Nuke
+2400760,7,,left over,Inferno,7. Inferno was left over
+2400761,1,Natus Vincere,removed,Dust2,1. Natus Vincere removed Dust2
+2400761,2,Legacy,removed,Anubis,2. Legacy removed Anubis
+2400761,3,Natus Vincere,picked,Ancient,3. Natus Vincere picked Ancient
+2400761,4,Legacy,picked,Mirage,4. Legacy picked Mirage
+2400761,5,Legacy,removed,Nuke,5. Legacy removed Nuke
+2400761,6,Natus Vincere,removed,Cache,6. Natus Vincere removed Cache
+2400761,7,,left over,Inferno,7. Inferno was left over
+2400762,1,Ninjas in Pyjamas,removed,Dust2,1. Ninjas in Pyjamas removed Dust2
+2400762,2,FURIA,removed,Anubis,2. FURIA removed Anubis
+2400762,3,Ninjas in Pyjamas,picked,Ancient,3. Ninjas in Pyjamas picked Ancient
+2400762,4,FURIA,picked,Inferno,4. FURIA picked Inferno
+2400762,5,FURIA,removed,Nuke,5. FURIA removed Nuke
+2400762,6,Ninjas in Pyjamas,removed,Mirage,6. Ninjas in Pyjamas removed Mirage
+2400762,7,,left over,Cache,7. Cache was left over
+2400763,1,1win,removed,Nuke,1. 1win removed Nuke
+2400763,2,Aurora,removed,Ancient,2. Aurora removed Ancient
+2400763,3,1win,picked,Cache,3. 1win picked Cache
+2400763,4,Aurora,picked,Anubis,4. Aurora picked Anubis
+2400763,5,Aurora,removed,Mirage,5. Aurora removed Mirage
+2400763,6,1win,removed,Inferno,6. 1win removed Inferno
+2400763,7,,left over,Dust2,7. Dust2 was left over
+2400764,1,Nemiga,removed,Mirage,1. Nemiga removed Mirage
+2400764,2,Spirit,removed,Inferno,2. Spirit removed Inferno
+2400764,3,Nemiga,picked,Cache,3. Nemiga picked Cache
+2400764,4,Spirit,picked,Nuke,4. Spirit picked Nuke
+2400764,5,Spirit,removed,Anubis,5. Spirit removed Anubis
+2400764,6,Nemiga,removed,Ancient,6. Nemiga removed Ancient
+2400764,7,,left over,Dust2,7. Dust2 was left over
+2400765,1,100 Thieves,removed,Nuke,1. 100 Thieves removed Nuke
+2400765,2,MOUZ,removed,Anubis,2. MOUZ removed Anubis
+2400765,3,100 Thieves,picked,Dust2,3. 100 Thieves picked Dust2
+2400765,4,MOUZ,picked,Mirage,4. MOUZ picked Mirage
+2400765,5,MOUZ,removed,Ancient,5. MOUZ removed Ancient
+2400765,6,100 Thieves,removed,Cache,6. 100 Thieves removed Cache
+2400765,7,,left over,Inferno,7. Inferno was left over
+2400766,1,G2,removed,Cache,1. G2 removed Cache
+2400766,2,FUT,removed,Inferno,2. FUT removed Inferno
+2400766,3,G2,picked,Dust2,3. G2 picked Dust2
+2400766,4,FUT,picked,Mirage,4. FUT picked Mirage
+2400766,5,FUT,removed,Anubis,5. FUT removed Anubis
+2400766,6,G2,removed,Nuke,6. G2 removed Nuke
+2400766,7,,left over,Ancient,7. Ancient was left over
+2400767,1,Legacy,removed,Anubis,1. Legacy removed Anubis
+2400767,2,BETBOOM,removed,Inferno,2. BETBOOM removed Inferno
+2400767,3,Legacy,picked,Cache,3. Legacy picked Cache
+2400767,4,BETBOOM,picked,Nuke,4. BETBOOM picked Nuke
+2400767,5,BETBOOM,removed,Dust2,5. BETBOOM removed Dust2
+2400767,6,Legacy,removed,Mirage,6. Legacy removed Mirage
+2400767,7,,left over,Ancient,7. Ancient was left over
+2400768,1,1win,removed,Nuke,1. 1win removed Nuke
+2400768,2,Falcons,removed,Cache,2. Falcons removed Cache
+2400768,3,1win,picked,Mirage,3. 1win picked Mirage
+2400768,4,Falcons,picked,Anubis,4. Falcons picked Anubis
+2400768,5,Falcons,removed,Ancient,5. Falcons removed Ancient
+2400768,6,1win,removed,Inferno,6. 1win removed Inferno
+2400768,7,,left over,Dust2,7. Dust2 was left over
+2400769,1,Astralis,removed,Anubis,1. Astralis removed Anubis
+2400769,2,Vitality,removed,Ancient,2. Vitality removed Ancient
+2400769,3,Astralis,picked,Cache,3. Astralis picked Cache
+2400769,4,Vitality,picked,Dust2,4. Vitality picked Dust2
+2400769,5,Vitality,removed,Inferno,5. Vitality removed Inferno
+2400769,6,Astralis,removed,Mirage,6. Astralis removed Mirage
+2400769,7,,left over,Nuke,7. Nuke was left over
+2400770,1,Natus Vincere,removed,Nuke,1. Natus Vincere removed Nuke
+2400770,2,FURIA,removed,Anubis,2. FURIA removed Anubis
+2400770,3,Natus Vincere,picked,Ancient,3. Natus Vincere picked Ancient
+2400770,4,FURIA,picked,Inferno,4. FURIA picked Inferno
+2400770,5,FURIA,removed,Cache,5. FURIA removed Cache
+2400770,6,Natus Vincere,removed,Dust2,6. Natus Vincere removed Dust2
+2400770,7,,left over,Mirage,7. Mirage was left over
+2400771,1,Ninjas in Pyjamas,removed,Anubis,1. Ninjas in Pyjamas removed Anubis
+2400771,2,Aurora,removed,Ancient,2. Aurora removed Ancient
+2400771,3,Ninjas in Pyjamas,picked,Mirage,3. Ninjas in Pyjamas picked Mirage
+2400771,4,Aurora,picked,Dust2,4. Aurora picked Dust2
+2400771,5,Aurora,removed,Inferno,5. Aurora removed Inferno
+2400771,6,Ninjas in Pyjamas,removed,Cache,6. Ninjas in Pyjamas removed Cache
+2400771,7,,left over,Nuke,7. Nuke was left over
+2400772,1,Nemiga,removed,Inferno,1. Nemiga removed Inferno
+2400772,2,MOUZ,removed,Anubis,2. MOUZ removed Anubis
+2400772,3,Nemiga,picked,Ancient,3. Nemiga picked Ancient
+2400772,4,MOUZ,picked,Nuke,4. MOUZ picked Nuke
+2400772,5,MOUZ,removed,Cache,5. MOUZ removed Cache
+2400772,6,Nemiga,removed,Mirage,6. Nemiga removed Mirage
+2400772,7,,left over,Dust2,7. Dust2 was left over
+2400773,1,Legacy,removed,Anubis,1. Legacy removed Anubis
+2400773,2,G2,removed,Cache,2. G2 removed Cache
+2400773,3,Legacy,picked,Mirage,3. Legacy picked Mirage
+2400773,4,G2,picked,Inferno,4. G2 picked Inferno
+2400773,5,G2,removed,Nuke,5. G2 removed Nuke
+2400773,6,Legacy,removed,Ancient,6. Legacy removed Ancient
+2400773,7,,left over,Dust2,7. Dust2 was left over
+2400774,1,Vitality,removed,Ancient,1. Vitality removed Ancient
+2400774,2,Natus Vincere,removed,Dust2,2. Natus Vincere removed Dust2
+2400774,3,Vitality,picked,Inferno,3. Vitality picked Inferno
+2400774,4,Natus Vincere,picked,Anubis,4. Natus Vincere picked Anubis
+2400774,5,Natus Vincere,removed,Mirage,5. Natus Vincere removed Mirage
+2400774,6,Vitality,removed,Nuke,6. Vitality removed Nuke
+2400774,7,,left over,Cache,7. Cache was left over
+2400775,1,Ninjas in Pyjamas,removed,Anubis,1. Ninjas in Pyjamas removed Anubis
+2400775,2,Falcons,removed,Nuke,2. Falcons removed Nuke
+2400775,3,Ninjas in Pyjamas,picked,Ancient,3. Ninjas in Pyjamas picked Ancient
+2400775,4,Falcons,picked,Dust2,4. Falcons picked Dust2
+2400775,5,Falcons,removed,Cache,5. Falcons removed Cache
+2400775,6,Ninjas in Pyjamas,removed,Inferno,6. Ninjas in Pyjamas removed Inferno
+2400775,7,,left over,Mirage,7. Mirage was left over
+2400776,1,Spirit,removed,Inferno,1. Spirit removed Inferno
+2400776,2,FUT,removed,Nuke,2. FUT removed Nuke
+2400776,3,Spirit,picked,Dust2,3. Spirit picked Dust2
+2400776,4,FUT,picked,Cache,4. FUT picked Cache
+2400776,5,FUT,removed,Ancient,5. FUT removed Ancient
+2400776,6,Spirit,removed,Mirage,6. Spirit removed Mirage
+2400776,7,,left over,Anubis,7. Anubis was left over
+2400777,1,BETBOOM,removed,Inferno,1. BETBOOM removed Inferno
+2400777,2,Astralis,removed,Anubis,2. Astralis removed Anubis
+2400777,3,BETBOOM,picked,Mirage,3. BETBOOM picked Mirage
+2400777,4,Astralis,picked,Cache,4. Astralis picked Cache
+2400777,5,Astralis,removed,Nuke,5. Astralis removed Nuke
+2400777,6,BETBOOM,removed,Ancient,6. BETBOOM removed Ancient
+2400777,7,,left over,Dust2,7. Dust2 was left over
+2400778,1,1win,removed,Nuke,1. 1win removed Nuke
+2400778,2,FURIA,removed,Anubis,2. FURIA removed Anubis
+2400778,3,1win,picked,Cache,3. 1win picked Cache
+2400778,4,FURIA,picked,Dust2,4. FURIA picked Dust2
+2400778,5,FURIA,removed,Ancient,5. FURIA removed Ancient
+2400778,6,1win,removed,Inferno,6. 1win removed Inferno
+2400778,7,,left over,Mirage,7. Mirage was left over
+2400779,1,Aurora,removed,Ancient,1. Aurora removed Ancient
+2400779,2,100 Thieves,removed,Anubis,2. 100 Thieves removed Anubis
+2400779,3,Aurora,picked,Nuke,3. Aurora picked Nuke
+2400779,4,100 Thieves,picked,Dust2,4. 100 Thieves picked Dust2
+2400779,5,100 Thieves,removed,Cache,5. 100 Thieves removed Cache
+2400779,6,Aurora,removed,Mirage,6. Aurora removed Mirage
+2400779,7,,left over,Inferno,7. Inferno was left over
+2400780,1,Vitality,removed,Ancient,1. Vitality removed Ancient
+2400780,2,Ninjas in Pyjamas,removed,Anubis,2. Ninjas in Pyjamas removed Anubis
+2400780,3,Vitality,picked,Dust2,3. Vitality picked Dust2
+2400780,4,Ninjas in Pyjamas,picked,Nuke,4. Ninjas in Pyjamas picked Nuke
+2400780,5,Ninjas in Pyjamas,removed,Inferno,5. Ninjas in Pyjamas removed Inferno
+2400780,6,Vitality,removed,Mirage,6. Vitality removed Mirage
+2400780,7,,left over,Cache,7. Cache was left over
+2400781,1,Legacy,removed,Anubis,1. Legacy removed Anubis
+2400781,2,Nemiga,removed,Inferno,2. Nemiga removed Inferno
+2400781,3,Legacy,picked,Mirage,3. Legacy picked Mirage
+2400781,4,Nemiga,picked,Ancient,4. Nemiga picked Ancient
+2400781,5,Nemiga,removed,Cache,5. Nemiga removed Cache
+2400781,6,Legacy,removed,Nuke,6. Legacy removed Nuke
+2400781,7,,left over,Dust2,7. Dust2 was left over
+2400782,1,MOUZ,removed,Anubis,1. MOUZ removed Anubis
+2400782,2,1win,removed,Nuke,2. 1win removed Nuke
+2400782,3,MOUZ,picked,Inferno,3. MOUZ picked Inferno
+2400782,4,1win,picked,Cache,4. 1win picked Cache
+2400782,5,1win,removed,Ancient,5. 1win removed Ancient
+2400782,6,MOUZ,removed,Mirage,6. MOUZ removed Mirage
+2400782,7,,left over,Dust2,7. Dust2 was left over
+2400783,1,BETBOOM,removed,Inferno,1. BETBOOM removed Inferno
+2400783,2,Natus Vincere,removed,Nuke,2. Natus Vincere removed Nuke
+2400783,3,BETBOOM,picked,Mirage,3. BETBOOM picked Mirage
+2400783,4,Natus Vincere,picked,Ancient,4. Natus Vincere picked Ancient
+2400783,5,Natus Vincere,removed,Dust2,5. Natus Vincere removed Dust2
+2400783,6,BETBOOM,removed,Cache,6. BETBOOM removed Cache
+2400783,7,,left over,Anubis,7. Anubis was left over
+2400784,1,Spirit,removed,Inferno,1. Spirit removed Inferno
+2400784,2,G2,removed,Cache,2. G2 removed Cache
+2400784,3,Spirit,picked,Nuke,3. Spirit picked Nuke
+2400784,4,G2,picked,Ancient,4. G2 picked Ancient
+2400784,5,G2,removed,Mirage,5. G2 removed Mirage
+2400784,6,Spirit,removed,Anubis,6. Spirit removed Anubis
+2400784,7,,left over,Dust2,7. Dust2 was left over
+2400785,1,Aurora,removed,Ancient,1. Aurora removed Ancient
+2400785,2,Falcons,removed,Nuke,2. Falcons removed Nuke
+2400785,3,Aurora,picked,Dust2,3. Aurora picked Dust2
+2400785,4,Falcons,picked,Inferno,4. Falcons picked Inferno
+2400785,5,Falcons,removed,Anubis,5. Falcons removed Anubis
+2400785,6,Aurora,removed,Mirage,6. Aurora removed Mirage
+2400785,7,,left over,Cache,7. Cache was left over
+2400786,1,Legacy,removed,Anubis,1. Legacy removed Anubis
+2400786,2,Ninjas in Pyjamas,removed,Dust2,2. Ninjas in Pyjamas removed Dust2
+2400786,3,Legacy,picked,Inferno,3. Legacy picked Inferno
+2400786,4,Ninjas in Pyjamas,picked,Ancient,4. Ninjas in Pyjamas picked Ancient
+2400786,5,Ninjas in Pyjamas,removed,Cache,5. Ninjas in Pyjamas removed Cache
+2400786,6,Legacy,removed,Nuke,6. Legacy removed Nuke
+2400786,7,,left over,Mirage,7. Mirage was left over
+2400787,1,Aurora,removed,Ancient,1. Aurora removed Ancient
+2400787,2,Natus Vincere,removed,Nuke,2. Natus Vincere removed Nuke
+2400787,3,Aurora,picked,Dust2,3. Aurora picked Dust2
+2400787,4,Natus Vincere,picked,Mirage,4. Natus Vincere picked Mirage
+2400787,5,Natus Vincere,removed,Cache,5. Natus Vincere removed Cache
+2400787,6,Aurora,removed,Inferno,6. Aurora removed Inferno
+2400787,7,,left over,Anubis,7. Anubis was left over
+2400788,1,Spirit,removed,Inferno,1. Spirit removed Inferno
+2400788,2,MOUZ,removed,Anubis,2. MOUZ removed Anubis
+2400788,3,Spirit,picked,Ancient,3. Spirit picked Ancient
+2400788,4,MOUZ,picked,Mirage,4. MOUZ picked Mirage
+2400788,5,MOUZ,removed,Cache,5. MOUZ removed Cache
+2400788,6,Spirit,removed,Nuke,6. Spirit removed Nuke
+2400788,7,,left over,Dust2,7. Dust2 was left over
+2400789,1,Ninjas in Pyjamas,removed,Inferno,1. Ninjas in Pyjamas removed Inferno
+2400789,2,G2,removed,Cache,2. G2 removed Cache
+2400789,3,Ninjas in Pyjamas,picked,Nuke,3. Ninjas in Pyjamas picked Nuke
+2400789,4,G2,picked,Anubis,4. G2 picked Anubis
+2400789,5,G2,removed,Mirage,5. G2 removed Mirage
+2400789,6,Ninjas in Pyjamas,removed,Dust2,6. Ninjas in Pyjamas removed Dust2
+2400789,7,,left over,Ancient,7. Ancient was left over
+2400790,1,Natus Vincere,removed,Mirage,1. Natus Vincere removed Mirage
+2400790,2,FUT,removed,Inferno,2. FUT removed Inferno
+2400790,3,Natus Vincere,picked,Ancient,3. Natus Vincere picked Ancient
+2400790,4,FUT,picked,Dust2,4. FUT picked Dust2
+2400790,5,FUT,removed,Cache,5. FUT removed Cache
+2400790,6,Natus Vincere,removed,Anubis,6. Natus Vincere removed Anubis
+2400790,7,,left over,Nuke,7. Nuke was left over
+2400791,1,1win,removed,Nuke,1. 1win removed Nuke
+2400791,2,Vitality,removed,Ancient,2. Vitality removed Ancient
+2400791,3,1win,picked,Cache,3. 1win picked Cache
+2400791,4,Vitality,picked,Inferno,4. Vitality picked Inferno
+2400791,5,Vitality,removed,Anubis,5. Vitality removed Anubis
+2400791,6,1win,removed,Dust2,6. 1win removed Dust2
+2400791,7,,left over,Mirage,7. Mirage was left over
+2400792,1,Spirit,removed,Inferno,1. Spirit removed Inferno
+2400792,2,FURIA,removed,Anubis,2. FURIA removed Anubis
+2400792,3,Spirit,picked,Ancient,3. Spirit picked Ancient
+2400792,4,FURIA,picked,Dust2,4. FURIA picked Dust2
+2400792,5,FURIA,removed,Nuke,5. FURIA removed Nuke
+2400792,6,Spirit,removed,Cache,6. Spirit removed Cache
+2400792,7,,left over,Mirage,7. Mirage was left over
+2400793,1,Natus Vincere,removed,Inferno,1. Natus Vincere removed Inferno
+2400793,2,G2,removed,Cache,2. G2 removed Cache
+2400793,3,Natus Vincere,picked,Mirage,3. Natus Vincere picked Mirage
+2400793,4,G2,picked,Dust2,4. G2 picked Dust2
+2400793,5,G2,removed,Nuke,5. G2 removed Nuke
+2400793,6,Natus Vincere,removed,Anubis,6. Natus Vincere removed Anubis
+2400793,7,,left over,Ancient,7. Ancient was left over
+2400794,1,1win,removed,Nuke,1. 1win removed Nuke
+2400794,2,FURIA,removed,Anubis,2. FURIA removed Anubis
+2400794,3,1win,picked,Cache,3. 1win picked Cache
+2400794,4,FURIA,picked,Dust2,4. FURIA picked Dust2
+2400794,5,FURIA,removed,Ancient,5. FURIA removed Ancient
+2400794,6,1win,removed,Inferno,6. 1win removed Inferno
+2400794,7,,left over,Mirage,7. Mirage was left over
+2400795,1,1win,removed,Nuke,1. 1win removed Nuke
+2400795,2,G2,removed,Cache,2. G2 removed Cache
+2400795,3,1win,picked,Mirage,3. 1win picked Mirage
+2400795,4,G2,picked,Ancient,4. G2 picked Ancient
+2400795,5,G2,removed,Anubis,5. G2 removed Anubis
+2400795,6,1win,removed,Inferno,6. 1win removed Inferno
+2400795,7,,left over,Dust2,7. Dust2 was left over
+2400796,1,FURIA,removed,Anubis,1. FURIA removed Anubis
+2400796,2,Natus Vincere,removed,Nuke,2. Natus Vincere removed Nuke
+2400796,3,FURIA,picked,Dust2,3. FURIA picked Dust2
+2400796,4,Natus Vincere,picked,Ancient,4. Natus Vincere picked Ancient
+2400796,5,FURIA,picked,Inferno,5. FURIA picked Inferno
+2400796,6,Natus Vincere,picked,Cache,6. Natus Vincere picked Cache
+2400796,7,,left over,Mirage,7. Mirage was left over

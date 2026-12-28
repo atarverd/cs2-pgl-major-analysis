@@ -1,0 +1,49 @@
+event_id,event_name,team_id,team_name,placement,prize_money,next_stage
+9303,PGL Major Singapore 2026 Stage 1,4411,Ninjas in Pyjamas,1-2nd,,Stage 2
+9303,PGL Major Singapore 2026 Stage 1,12774,FlyQuest,1-2nd,,Stage 2
+9303,PGL Major Singapore 2026 Stage 1,5973,Liquid,3-5th,,Stage 2
+9303,PGL Major Singapore 2026 Stage 1,12467,PARIVISION,3-5th,,Stage 2
+9303,PGL Major Singapore 2026 Stage 1,11251,Eternal Fire,3-5th,,Stage 2
+9303,PGL Major Singapore 2026 Stage 1,8840,Lynn Vision,6-8th,,Stage 2
+9303,PGL Major Singapore 2026 Stage 1,9455,Imperial,6-8th,,Stage 2
+9303,PGL Major Singapore 2026 Stage 1,8474,100 Thieves,6-8th,,Stage 2
+9303,PGL Major Singapore 2026 Stage 1,12376,M80,9-11th,,
+9303,PGL Major Singapore 2026 Stage 1,12257,Wildcard,9-11th,,
+9303,PGL Major Singapore 2026 Stage 1,7175,HEROIC,9-11th,,
+9303,PGL Major Singapore 2026 Stage 1,12646,Chinggis Warriors,12-14th,,
+9303,PGL Major Singapore 2026 Stage 1,9996,9z,12-14th,,
+9303,PGL Major Singapore 2026 Stage 1,6667,FaZe,12-14th,,
+9303,PGL Major Singapore 2026 Stage 1,12878,BC.Game,15-16th,,
+9303,PGL Major Singapore 2026 Stage 1,13926,DENDELE,15-16th,,
+9304,PGL Major Singapore 2026 Stage 2,13286,FUT,1-2nd,,Stage 3
+9304,PGL Major Singapore 2026 Stage 2,5995,G2,1-2nd,,Stage 3
+9304,PGL Major Singapore 2026 Stage 2,4411,Ninjas in Pyjamas,3-5th,,Stage 3
+9304,PGL Major Singapore 2026 Stage 2,6665,Astralis,3-5th,,Stage 3
+9304,PGL Major Singapore 2026 Stage 2,10621,1win,3-5th,,Stage 3
+9304,PGL Major Singapore 2026 Stage 2,7969,Nemiga,6-8th,,Stage 3
+9304,PGL Major Singapore 2026 Stage 2,8474,100 Thieves,6-8th,,Stage 3
+9304,PGL Major Singapore 2026 Stage 2,4608,Natus Vincere,6-8th,,Stage 3
+9304,PGL Major Singapore 2026 Stage 2,6248,The MongolZ,9-11th,"$10,000",
+9304,PGL Major Singapore 2026 Stage 2,12774,FlyQuest,9-11th,"$10,000",
+9304,PGL Major Singapore 2026 Stage 2,9215,MIBR,9-11th,"$10,000",
+9304,PGL Major Singapore 2026 Stage 2,12467,PARIVISION,12-14th,"$10,000",
+9304,PGL Major Singapore 2026 Stage 2,11251,Eternal Fire,12-14th,"$10,000",
+9304,PGL Major Singapore 2026 Stage 2,5973,Liquid,12-14th,"$10,000",
+9304,PGL Major Singapore 2026 Stage 2,9455,Imperial,15-16th,"$10,000",
+9304,PGL Major Singapore 2026 Stage 2,8840,Lynn Vision,15-16th,"$10,000",
+8302,PGL Major Singapore 2026,8297,FURIA,1st,"$500,000",
+8302,PGL Major Singapore 2026,4608,Natus Vincere,2nd,"$170,000",
+8302,PGL Major Singapore 2026,5995,G2,3rd,"$100,000",
+8302,PGL Major Singapore 2026,10621,1win,4th,"$60,000",
+8302,PGL Major Singapore 2026,7020,Spirit,5-8th,"$45,000",
+8302,PGL Major Singapore 2026,9565,Vitality,5-8th,"$45,000",
+8302,PGL Major Singapore 2026,13286,FUT,5-8th,"$45,000",
+8302,PGL Major Singapore 2026,4411,Ninjas in Pyjamas,5-8th,"$45,000",
+8302,PGL Major Singapore 2026,4494,MOUZ,9-11th,"$20,000",
+8302,PGL Major Singapore 2026,11861,Aurora,9-11th,"$20,000",
+8302,PGL Major Singapore 2026,12468,Legacy,9-11th,"$20,000",
+8302,PGL Major Singapore 2026,11283,Falcons,12-14th,"$20,000",
+8302,PGL Major Singapore 2026,12394,BETBOOM,12-14th,"$20,000",
+8302,PGL Major Singapore 2026,7969,Nemiga,12-14th,"$20,000",
+8302,PGL Major Singapore 2026,8474,100 Thieves,15-16th,"$20,000",
+8302,PGL Major Singapore 2026,6665,Astralis,15-16th,"$20,000",

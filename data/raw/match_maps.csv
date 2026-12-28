@@ -1,0 +1,244 @@
+match_id,mapstatsid,map_number,map_name,team1_name,team1_score,team2_name,team2_score,team1_starting_side,team1_first_half,team2_first_half,team1_second_half,team2_second_half,team1_overtime,team2_overtime,half_score_text,picked_by,played,stats_url,team_rating_text,first_kills_text,clutches_won_text
+2400494,244965,1,Mirage,HEROIC,6,Imperial,13,CT,6,6,0,7,,,(6:6; 0:7),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244965/heroic-vs-imperial,0.80 : 1.35,10 : 9,1 : 0
+2400495,244967,1,Inferno,9z,11,Lynn Vision,13,CT,6,6,5,7,,,(6:6; 5:7),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244967/9z-vs-lynn-vision,1.04 : 1.14,12 : 12,3 : 0
+2400496,244968,1,Mirage,Ninjas in Pyjamas,13,M80,10,CT,5,7,8,3,,,(5:7; 8:3),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244968/ninjas-in-pyjamas-vs-m80,1.11 : 1.01,14 : 9,2 : 1
+2400497,244969,1,Dust2,100 Thieves,13,Chinggis Warriors,6,CT,7,5,6,1,,,(7:5; 6:1),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244969/100-thieves-vs-chinggis-warriors,1.31 : 0.95,13 : 6,3 : 0
+2400498,244970,1,Nuke,Liquid,13,BC.Game,1,CT,11,1,2,0,,,(11:1; 2:0),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244970/liquid-vs-bcgame,1.75 : 0.52,12 : 2,0 : 0
+2400499,244971,1,Ancient,PARIVISION,13,DENDELE,3,CT,9,3,4,0,,,(9:3; 4:0),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244971/parivision-vs-dendele,1.53 : 0.74,9 : 7,2 : 1
+2400500,244972,1,Nuke,FaZe,9,Wildcard,13,CT,5,7,4,6,,,(5:7; 4:6),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244972/faze-vs-wildcard,1.00 : 1.08,12 : 10,1 : 1
+2400501,244973,1,Dust2,Eternal Fire,7,FlyQuest,13,CT,4,8,3,5,,,(4:8; 3:5),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244973/eternal-fire-vs-flyquest,0.88 : 1.17,8 : 12,0 : 2
+2400557,244975,1,Ancient,Ninjas in Pyjamas,13,Lynn Vision,10,CT,7,5,6,5,,,(7:5; 6:5),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244975/ninjas-in-pyjamas-vs-lynn-vision,1.27 : 0.89,15 : 8,0 : 1
+2400558,244974,1,Nuke,HEROIC,13,Chinggis Warriors,3,CT,10,2,3,1,,,(10:2; 3:1),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244974/heroic-vs-chinggis-warriors,1.50 : 0.72,11 : 5,0 : 1
+2400559,244979,1,Nuke,100 Thieves,11,Imperial,13,CT,7,5,4,8,,,(7:5; 4:8),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244979/100-thieves-vs-imperial,1.03 : 1.14,10 : 14,0 : 3
+2400560,244977,1,Mirage,9z,8,M80,13,CT,3,9,5,4,,,(3:9; 5:4),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244977/9z-vs-m80,0.97 : 1.23,11 : 10,0 : 3
+2400561,244982,1,Dust2,PARIVISION,9,FlyQuest,13,CT,4,8,5,5,,,(4:8; 5:5),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244982/parivision-vs-flyquest,0.89 : 1.14,12 : 10,2 : 1
+2400562,244980,1,Anubis,Eternal Fire,13,DENDELE,8,T,7,5,6,3,,,(7:5; 6:3),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244980/dendele-vs-eternal-fire,1.18 : 0.96,8 : 13,2 : 1
+2400563,244983,1,Mirage,Liquid,13,Wildcard,8,CT,8,4,5,4,,,(8:4; 5:4),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244983/liquid-vs-wildcard,1.15 : 1.00,9 : 12,2 : 0
+2400564,244984,1,Mirage,FaZe,13,BC.Game,3,CT,10,2,3,1,,,(10:2; 3:1),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/244984/faze-vs-bcgame,1.45 : 0.63,13 : 3,0 : 0
+2400565,245004,1,Inferno,HEROIC,10,M80,13,CT,5,7,5,6,,,(5:7; 5:6),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245004/heroic-vs-m80,1.00 : 1.09,13 : 9,0 : 3
+2400566,245003,1,Mirage,Eternal Fire,13,100 Thieves,6,CT,8,4,5,2,,,(8:4; 5:2),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245003/eternal-fire-vs-100-thieves,1.25 : 0.84,10 : 9,0 : 2
+2400567,245006,1,Anubis,PARIVISION,13,FaZe,10,T,10,2,3,8,,,(10:2; 3:8),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245006/faze-vs-parivision,1.08 : 0.99,12 : 11,3 : 0
+2400568,245005,1,Dust2,Wildcard,8,Lynn Vision,13,CT,6,6,2,7,,,(6:6; 2:7),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245005/wildcard-vs-lynn-vision,0.94 : 1.18,11 : 10,1 : 1
+2400569,245008,1,Dust2,Imperial,11,FlyQuest,13,CT,7,5,4,8,,,(7:5; 4:8),FlyQuest,yes,https://www.hltv.org/stats/matches/mapstatsid/245008/imperial-vs-flyquest,1.08 : 1.10,12 : 12,1 : 2
+2400569,245011,2,Cache,Imperial,9,FlyQuest,13,T,7,5,2,8,,,(7:5; 2:8),Imperial,yes,https://www.hltv.org/stats/matches/mapstatsid/245011/flyquest-vs-imperial,0.81 : 1.28,8 : 14,3 : 1
+2400569,,3,Inferno,Imperial,-,FlyQuest,-,,,,,,,,,decider,no,,,,
+2400570,245007,1,Mirage,9z,13,DENDELE,5,CT,11,1,2,4,,,(11:1; 2:4),DENDELE,yes,https://www.hltv.org/stats/matches/mapstatsid/245007/9z-vs-dendele,1.37 : 0.79,11 : 7,1 : 0
+2400570,245010,2,Cache,9z,13,DENDELE,7,T,6,6,7,1,,,(6:6; 7:1),9z,yes,https://www.hltv.org/stats/matches/mapstatsid/245010/dendele-vs-9z,1.33 : 0.87,13 : 7,2 : 2
+2400570,,3,Nuke,9z,-,DENDELE,-,,,,,,,,,decider,no,,,,
+2400571,245014,1,Inferno,Ninjas in Pyjamas,13,Liquid,3,CT,9,3,4,0,,,(9:3; 4:0),Liquid,yes,https://www.hltv.org/stats/matches/mapstatsid/245014/ninjas-in-pyjamas-vs-liquid,1.44 : 0.77,9 : 7,1 : 0
+2400571,245016,2,Ancient,Ninjas in Pyjamas,13,Liquid,8,T,8,4,5,4,,,(8:4; 5:4),Ninjas in Pyjamas,yes,https://www.hltv.org/stats/matches/mapstatsid/245016/liquid-vs-ninjas-in-pyjamas,1.16 : 0.89,10 : 10,0 : 0
+2400571,,3,Nuke,Ninjas in Pyjamas,-,Liquid,-,,,,,,,,,decider,no,,,,
+2400572,245012,1,Ancient,BC.Game,11,Chinggis Warriors,13,CT,6,6,5,7,,,(6:6; 5:7),Chinggis Warriors,yes,https://www.hltv.org/stats/matches/mapstatsid/245012/bcgame-vs-chinggis-warriors,1.06 : 1.08,11 : 13,0 : 1
+2400572,245015,2,Dust2,BC.Game,13,Chinggis Warriors,6,T,6,6,7,0,,,(6:6; 7:0),BC.Game,yes,https://www.hltv.org/stats/matches/mapstatsid/245015/chinggis-warriors-vs-bcgame,1.36 : 0.74,9 : 10,0 : 1
+2400572,245018,3,Nuke,BC.Game,10,Chinggis Warriors,13,CT,3,9,7,4,,,(3:9; 7:4),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245018/bcgame-vs-chinggis-warriors,1.03 : 1.15,14 : 9,0 : 1
+2400573,245043,1,Dust2,M80,13,Eternal Fire,6,CT,10,2,3,4,,,(10:2; 3:4),Eternal Fire,yes,https://www.hltv.org/stats/matches/mapstatsid/245043/m80-vs-eternal-fire,1.36 : 0.70,12 : 7,0 : 1
+2400573,245044,2,Anubis,M80,3,Eternal Fire,13,CT,3,9,0,4,,,(3:9; 0:4),M80,yes,https://www.hltv.org/stats/matches/mapstatsid/245044/m80-vs-eternal-fire,0.65 : 1.48,6 : 10,0 : 0
+2400573,245046,3,Cache,M80,4,Eternal Fire,13,CT,2,10,2,3,,,(2:10; 2:3),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245046/m80-vs-eternal-fire,0.78 : 1.56,5 : 12,1 : 2
+2400574,245042,1,Mirage,HEROIC,13,FaZe,3,CT,9,3,4,0,,,(9:3; 4:0),FaZe,yes,https://www.hltv.org/stats/matches/mapstatsid/245042/heroic-vs-faze,1.42 : 0.83,11 : 5,2 : 0
+2400574,245045,2,Ancient,HEROIC,11,FaZe,13,T,5,7,6,6,,,(5:7; 6:6),HEROIC,yes,https://www.hltv.org/stats/matches/mapstatsid/245045/faze-vs-heroic,0.94 : 1.19,9 : 15,1 : 1
+2400574,245047,3,Nuke,HEROIC,13,FaZe,3,CT,9,3,4,0,,,(9:3; 4:0),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245047/heroic-vs-faze,1.41 : 0.77,11 : 5,1 : 0
+2400575,245051,1,Ancient,Lynn Vision,7,PARIVISION,13,CT,6,6,1,7,,,(6:6; 1:7),PARIVISION,yes,https://www.hltv.org/stats/matches/mapstatsid/245051/lynn-vision-vs-parivision,0.82 : 1.20,10 : 10,0 : 2
+2400575,245057,2,Dust2,Lynn Vision,10,PARIVISION,13,CT,4,8,6,5,,,(4:8; 6:5),Lynn Vision,yes,https://www.hltv.org/stats/matches/mapstatsid/245057/lynn-vision-vs-parivision,0.93 : 1.18,9 : 14,1 : 1
+2400575,,3,Inferno,Lynn Vision,-,PARIVISION,-,,,,,,,,,decider,no,,,,
+2400576,245048,1,Nuke,100 Thieves,5,9z,13,CT,4,8,1,5,,,(4:8; 1:5),9z,yes,https://www.hltv.org/stats/matches/mapstatsid/245048/100-thieves-vs-9z,0.77 : 1.35,5 : 13,0 : 2
+2400576,245055,2,Dust2,100 Thieves,13,9z,6,T,7,5,6,1,,,(7:5; 6:1),100 Thieves,yes,https://www.hltv.org/stats/matches/mapstatsid/245055/9z-vs-100-thieves,1.48 : 0.80,11 : 8,1 : 2
+2400576,245059,3,Ancient,100 Thieves,13,9z,5,CT,8,4,5,1,,,(8:4; 5:1),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245059/100-thieves-vs-9z,1.27 : 0.92,9 : 9,1 : 0
+2400577,245060,1,Anubis,Imperial,7,Liquid,13,T,6,6,1,7,,,(6:6; 1:7),Liquid,yes,https://www.hltv.org/stats/matches/mapstatsid/245060/liquid-vs-imperial,0.81 : 1.28,5 : 15,1 : 0
+2400577,245068,2,Cache,Imperial,13,Liquid,16,T,6,6,6,6,1,4,(6:6; 6:6) (1:4),Imperial,yes,https://www.hltv.org/stats/matches/mapstatsid/245068/liquid-vs-imperial,0.97 : 1.04,16 : 13,1 : 1
+2400577,,3,Mirage,Imperial,-,Liquid,-,,,,,,,,,decider,no,,,,
+2400578,245063,1,Dust2,Wildcard,13,Chinggis Warriors,7,CT,8,4,5,3,,,(8:4; 5:3),Chinggis Warriors,yes,https://www.hltv.org/stats/matches/mapstatsid/245063/wildcard-vs-chinggis-warriors,1.24 : 0.88,11 : 9,0 : 2
+2400578,245070,2,Cache,Wildcard,11,Chinggis Warriors,13,T,6,6,5,7,,,(6:6; 5:7),Wildcard,yes,https://www.hltv.org/stats/matches/mapstatsid/245070/chinggis-warriors-vs-wildcard,0.99 : 1.18,13 : 11,3 : 1
+2400578,245077,3,Nuke,Wildcard,19,Chinggis Warriors,16,CT,6,6,6,6,7,4,(6:6; 6:6) (7:4),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245077/wildcard-vs-chinggis-warriors,1.12 : 1.03,18 : 17,4 : 3
+2400579,245103,1,Nuke,Lynn Vision,13,HEROIC,11,CT,10,2,3,9,,,(10:2; 3:9),HEROIC,yes,https://www.hltv.org/stats/matches/mapstatsid/245103/lynn-vision-vs-heroic,1.05 : 1.09,11 : 13,2 : 0
+2400579,245104,2,Dust2,Lynn Vision,13,HEROIC,6,T,10,2,3,4,,,(10:2; 3:4),Lynn Vision,yes,https://www.hltv.org/stats/matches/mapstatsid/245104/heroic-vs-lynn-vision,1.40 : 0.76,13 : 6,1 : 2
+2400579,,3,Ancient,Lynn Vision,-,HEROIC,-,,,,,,,,,decider,no,,,,
+2400580,245105,1,Dust2,Imperial,13,Wildcard,11,CT,6,6,7,5,,,(6:6; 7:5),Wildcard,yes,https://www.hltv.org/stats/matches/mapstatsid/245105/imperial-vs-wildcard,1.18 : 0.92,13 : 11,1 : 1
+2400580,245108,2,Mirage,Imperial,11,Wildcard,13,T,1,11,10,2,,,(1:11; 10:2),Imperial,yes,https://www.hltv.org/stats/matches/mapstatsid/245108/wildcard-vs-imperial,1.04 : 1.11,10 : 14,0 : 1
+2400580,245113,3,Cache,Imperial,13,Wildcard,8,CT,7,5,6,3,,,(7:5; 6:3),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245113/imperial-vs-wildcard,1.22 : 0.87,12 : 9,0 : 1
+2400581,245117,1,Dust2,M80,6,100 Thieves,13,CT,4,8,2,5,,,(4:8; 2:5),100 Thieves,yes,https://www.hltv.org/stats/matches/mapstatsid/245117/m80-vs-100-thieves,0.81 : 1.21,10 : 9,0 : 0
+2400581,245121,2,Inferno,M80,13,100 Thieves,10,T,7,5,6,5,,,(7:5; 6:5),M80,yes,https://www.hltv.org/stats/matches/mapstatsid/245121/100-thieves-vs-m80,1.14 : 0.90,11 : 12,1 : 0
+2400581,245124,3,Mirage,M80,5,100 Thieves,13,CT,5,7,0,6,,,(5:7; 0:6),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245124/m80-vs-100-thieves,0.78 : 1.38,6 : 12,1 : 2
+2400582,245151,1,Cache,FUT,13,FlyQuest,10,CT,5,7,8,3,,,(5:7; 8:3),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245151/fut-vs-flyquest,1.15 : 1.02,12 : 11,1 : 1
+2400583,245150,1,Inferno,The MongolZ,13,Lynn Vision,9,CT,7,5,6,4,,,(7:5; 6:4),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245150/the-mongolz-vs-lynn-vision,1.17 : 0.93,11 : 11,1 : 1
+2400584,245153,1,Inferno,Astralis,13,Imperial,9,CT,9,3,4,6,,,(9:3; 4:6),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245153/astralis-vs-imperial,1.21 : 0.97,8 : 14,1 : 2
+2400585,245152,1,Mirage,Nemiga,7,Ninjas in Pyjamas,13,CT,4,8,3,5,,,(4:8; 3:5),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245152/nemiga-vs-ninjas-in-pyjamas,0.82 : 1.26,9 : 11,2 : 2
+2400586,245154,1,Mirage,G2,13,Liquid,8,CT,9,3,4,5,,,(9:3; 4:5),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245154/g2-vs-liquid,1.14 : 1.01,10 : 11,4 : 2
+2400587,245155,1,Cache,1win,13,Eternal Fire,10,T,7,5,6,5,,,(7:5; 6:5),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245155/eternal-fire-vs-1win,1.24 : 0.96,11 : 12,1 : 1
+2400588,245156,1,Ancient,Natus Vincere,13,PARIVISION,10,CT,9,3,4,7,,,(9:3; 4:7),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245156/natus-vincere-vs-parivision,1.20 : 1.02,13 : 10,2 : 1
+2400589,245157,1,Cache,MIBR,11,100 Thieves,13,CT,4,8,7,5,,,(4:8; 7:5),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245157/mibr-vs-100-thieves,0.99 : 1.07,8 : 15,1 : 3
+2400590,245161,1,Ancient,G2,13,Ninjas in Pyjamas,10,CT,8,4,5,6,,,(8:4; 5:6),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245161/g2-vs-ninjas-in-pyjamas,1.16 : 1.04,12 : 11,0 : 0
+2400591,245158,1,Ancient,Nemiga,13,Lynn Vision,1,CT,11,1,2,0,,,(11:1; 2:0),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245158/nemiga-vs-lynn-vision,1.70 : 0.52,10 : 4,1 : 0
+2400592,245164,1,Mirage,1win,13,The MongolZ,10,CT,8,4,5,6,,,(8:4; 5:6),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245164/1win-vs-the-mongolz,1.21 : 1.06,11 : 12,2 : 2
+2400593,245163,1,Anubis,Liquid,19,Eternal Fire,17,T,5,7,7,5,7,5,(5:7; 7:5) (7:5),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245163/eternal-fire-vs-liquid,1.19 : 1.08,16 : 20,4 : 2
+2400594,245169,1,Cache,FUT,13,100 Thieves,8,CT,5,7,8,1,,,(5:7; 8:1),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245169/fut-vs-100-thieves,1.27 : 0.95,14 : 7,0 : 1
+2400595,245170,1,Mirage,MIBR,16,Imperial,14,CT,5,7,7,5,4,2,(5:7; 7:5) (4:2),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245170/mibr-vs-imperial,1.08 : 1.05,13 : 17,4 : 2
+2400596,245174,1,Ancient,Natus Vincere,11,Astralis,13,CT,2,10,9,3,,,(2:10; 9:3),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245174/natus-vincere-vs-astralis,1.02 : 1.18,14 : 10,3 : 4
+2400597,245177,1,Inferno,FlyQuest,16,PARIVISION,14,CT,7,5,5,7,4,2,(7:5; 5:7) (4:2),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245177/flyquest-vs-parivision,1.12 : 0.97,15 : 15,3 : 1
+2400598,245213,1,Nuke,100 Thieves,11,Nemiga,13,CT,7,5,4,8,,,(7:5; 4:8),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245213/100-thieves-vs-nemiga,1.08 : 1.12,12 : 12,0 : 4
+2400599,245212,1,Nuke,Ninjas in Pyjamas,13,MIBR,10,CT,5,7,8,3,,,(5:7; 8:3),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245212/ninjas-in-pyjamas-vs-mibr,1.17 : 1.07,7 : 15,1 : 0
+2400600,245214,1,Mirage,Natus Vincere,13,Liquid,2,CT,10,2,3,0,,,(10:2; 3:0),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245214/natus-vincere-vs-liquid,1.52 : 0.76,9 : 6,3 : 1
+2400601,245215,1,Inferno,The MongolZ,13,FlyQuest,8,CT,9,3,4,5,,,(9:3; 4:5),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245215/the-mongolz-vs-flyquest,1.27 : 0.88,12 : 9,1 : 1
+2400602,245216,1,Dust2,G2,13,1win,6,CT,8,4,5,2,,,(8:4; 5:2),1win,yes,https://www.hltv.org/stats/matches/mapstatsid/245216/g2-vs-1win,1.31 : 0.89,15 : 4,1 : 1
+2400602,245219,2,Inferno,G2,13,1win,9,T,9,3,4,6,,,(9:3; 4:6),G2,yes,https://www.hltv.org/stats/matches/mapstatsid/245219/1win-vs-g2,1.30 : 0.87,16 : 6,2 : 1
+2400602,,3,Mirage,G2,-,1win,-,,,,,,,,,decider,no,,,,
+2400603,245217,1,Ancient,Eternal Fire,13,Lynn Vision,3,T,9,3,4,0,,,(9:3; 4:0),Eternal Fire,yes,https://www.hltv.org/stats/matches/mapstatsid/245217/lynn-vision-vs-eternal-fire,1.42 : 0.67,12 : 4,0 : 0
+2400603,245218,2,Dust2,Eternal Fire,13,Lynn Vision,2,CT,10,2,3,0,,,(10:2; 3:0),Lynn Vision,yes,https://www.hltv.org/stats/matches/mapstatsid/245218/eternal-fire-vs-lynn-vision,1.64 : 0.57,12 : 3,0 : 0
+2400603,,3,Cache,Eternal Fire,-,Lynn Vision,-,,,,,,,,,decider,no,,,,
+2400604,245223,1,Dust2,FUT,13,Astralis,11,CT,7,5,6,6,,,(7:5; 6:6),Astralis,yes,https://www.hltv.org/stats/matches/mapstatsid/245223/fut-vs-astralis,1.16 : 0.97,12 : 12,1 : 4
+2400604,245226,2,Mirage,FUT,13,Astralis,9,T,4,8,9,1,,,(4:8; 9:1),FUT,yes,https://www.hltv.org/stats/matches/mapstatsid/245226/astralis-vs-fut,1.22 : 0.98,8 : 14,4 : 0
+2400604,,3,Ancient,FUT,-,Astralis,-,,,,,,,,,decider,no,,,,
+2400605,245221,1,Dust2,Imperial,13,PARIVISION,7,CT,8,4,5,3,,,(8:4; 5:3),PARIVISION,yes,https://www.hltv.org/stats/matches/mapstatsid/245221/imperial-vs-parivision,1.16 : 0.97,8 : 12,4 : 2
+2400605,245225,2,Cache,Imperial,7,PARIVISION,13,T,6,6,1,7,,,(6:6; 1:7),Imperial,yes,https://www.hltv.org/stats/matches/mapstatsid/245225/parivision-vs-imperial,0.85 : 1.25,7 : 13,1 : 1
+2400605,245230,3,Inferno,Imperial,11,PARIVISION,13,CT,7,5,4,8,,,(7:5; 4:8),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245230/imperial-vs-parivision,0.98 : 1.12,10 : 14,0 : 1
+2400606,245266,1,Ancient,1win,9,Nemiga,13,CT,6,6,3,7,,,(6:6; 3:7),Nemiga,yes,https://www.hltv.org/stats/matches/mapstatsid/245266/1win-vs-nemiga,0.93 : 1.21,9 : 13,2 : 0
+2400606,245267,2,Cache,1win,13,Nemiga,8,T,4,8,9,0,,,(4:8; 9:0),1win,yes,https://www.hltv.org/stats/matches/mapstatsid/245267/nemiga-vs-1win,1.37 : 0.90,14 : 7,2 : 1
+2400606,245269,3,Dust2,1win,13,Nemiga,6,CT,6,6,7,0,,,(6:6; 7:0),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245269/1win-vs-nemiga,1.31 : 0.93,13 : 6,1 : 1
+2400607,245265,1,Cache,Liquid,6,MIBR,13,CT,3,9,3,4,,,(3:9; 3:4),MIBR,yes,https://www.hltv.org/stats/matches/mapstatsid/245265/liquid-vs-mibr,0.85 : 1.36,5 : 14,1 : 2
+2400607,245268,2,Anubis,Liquid,10,MIBR,13,CT,7,5,3,8,,,(7:5; 3:8),Liquid,yes,https://www.hltv.org/stats/matches/mapstatsid/245268/liquid-vs-mibr,1.03 : 1.18,11 : 12,3 : 4
+2400607,,3,Mirage,Liquid,-,MIBR,-,,,,,,,,,decider,no,,,,
+2400608,245273,1,Inferno,Astralis,13,The MongolZ,10,CT,8,4,5,6,,,(8:4; 5:6),The MongolZ,yes,https://www.hltv.org/stats/matches/mapstatsid/245273/astralis-vs-the-mongolz,1.15 : 1.04,12 : 11,3 : 1
+2400608,245276,2,Ancient,Astralis,6,The MongolZ,13,T,4,8,2,5,,,(4:8; 2:5),Astralis,yes,https://www.hltv.org/stats/matches/mapstatsid/245276/the-mongolz-vs-astralis,0.82 : 1.30,10 : 9,1 : 1
+2400608,245281,3,Cache,Astralis,13,The MongolZ,9,CT,8,4,5,5,,,(8:4; 5:5),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245281/astralis-vs-the-mongolz,1.13 : 0.99,13 : 9,1 : 1
+2400609,245270,1,Ancient,FlyQuest,13,Eternal Fire,8,CT,7,5,6,3,,,(7:5; 6:3),Eternal Fire,yes,https://www.hltv.org/stats/matches/mapstatsid/245270/flyquest-vs-eternal-fire,1.18 : 0.93,11 : 10,2 : 1
+2400609,245274,2,Inferno,FlyQuest,9,Eternal Fire,13,T,3,9,6,4,,,(3:9; 6:4),FlyQuest,yes,https://www.hltv.org/stats/matches/mapstatsid/245274/eternal-fire-vs-flyquest,0.98 : 1.19,13 : 9,0 : 2
+2400609,245279,3,Anubis,FlyQuest,13,Eternal Fire,11,CT,5,7,8,4,,,(5:7; 8:4),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245279/flyquest-vs-eternal-fire,1.14 : 1.02,13 : 11,3 : 1
+2400610,245288,1,Inferno,Ninjas in Pyjamas,2,Natus Vincere,13,CT,2,10,0,3,,,(2:10; 0:3),Natus Vincere,yes,https://www.hltv.org/stats/matches/mapstatsid/245288/ninjas-in-pyjamas-vs-natus-vincere,0.55 : 1.56,4 : 10,0 : 1
+2400610,245291,2,Mirage,Ninjas in Pyjamas,13,Natus Vincere,11,T,4,8,9,3,,,(4:8; 9:3),Ninjas in Pyjamas,yes,https://www.hltv.org/stats/matches/mapstatsid/245291/natus-vincere-vs-ninjas-in-pyjamas,1.11 : 1.04,10 : 13,2 : 2
+2400610,245297,3,Ancient,Ninjas in Pyjamas,13,Natus Vincere,9,CT,9,3,4,6,,,(9:3; 4:6),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245297/ninjas-in-pyjamas-vs-natus-vincere,1.14 : 1.00,13 : 9,1 : 0
+2400611,245285,1,Inferno,100 Thieves,13,PARIVISION,11,CT,5,7,8,4,,,(5:7; 8:4),PARIVISION,yes,https://www.hltv.org/stats/matches/mapstatsid/245285/100-thieves-vs-parivision,1.01 : 1.06,10 : 14,1 : 0
+2400611,245292,2,Dust2,100 Thieves,16,PARIVISION,14,CT,7,5,5,7,4,2,(7:5; 5:7) (4:2),100 Thieves,yes,https://www.hltv.org/stats/matches/mapstatsid/245292/100-thieves-vs-parivision,1.16 : 0.99,19 : 11,1 : 2
+2400611,,3,Mirage,100 Thieves,-,PARIVISION,-,,,,,,,,,decider,no,,,,
+2400612,245337,1,Anubis,Nemiga,13,MIBR,7,T,6,6,7,1,,,(6:6; 7:1),MIBR,yes,https://www.hltv.org/stats/matches/mapstatsid/245337/mibr-vs-nemiga,1.24 : 0.96,12 : 8,2 : 2
+2400612,245338,2,Ancient,Nemiga,16,MIBR,14,T,4,8,8,4,4,2,(4:8; 8:4) (4:2),Nemiga,yes,https://www.hltv.org/stats/matches/mapstatsid/245338/mibr-vs-nemiga,1.02 : 1.10,13 : 17,1 : 0
+2400612,,3,Cache,Nemiga,-,MIBR,-,,,,,,,,,decider,no,,,,
+2400613,245340,1,Cache,100 Thieves,13,FlyQuest,5,CT,9,3,4,2,,,(9:3; 4:2),FlyQuest,yes,https://www.hltv.org/stats/matches/mapstatsid/245340/100-thieves-vs-flyquest,1.29 : 0.78,14 : 4,0 : 0
+2400613,245342,2,Dust2,100 Thieves,10,FlyQuest,13,T,6,6,4,7,,,(6:6; 4:7),100 Thieves,yes,https://www.hltv.org/stats/matches/mapstatsid/245342/flyquest-vs-100-thieves,0.90 : 1.19,8 : 15,2 : 0
+2400613,245343,3,Ancient,100 Thieves,13,FlyQuest,1,CT,11,1,2,0,,,(11:1; 2:0),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245343/100-thieves-vs-flyquest,1.77 : 0.35,13 : 1,0 : 0
+2400614,245347,1,Cache,The MongolZ,13,Natus Vincere,6,T,7,5,6,1,,,(7:5; 6:1),Natus Vincere,yes,https://www.hltv.org/stats/matches/mapstatsid/245347/natus-vincere-vs-the-mongolz,1.32 : 0.94,10 : 9,3 : 0
+2400614,245352,2,Nuke,The MongolZ,17,Natus Vincere,19,T,6,6,6,6,5,7,(6:6; 6:6) (5:7),The MongolZ,yes,https://www.hltv.org/stats/matches/mapstatsid/245352/natus-vincere-vs-the-mongolz,1.03 : 1.11,19 : 17,4 : 2
+2400614,245359,3,Inferno,The MongolZ,9,Natus Vincere,13,CT,6,6,3,7,,,(6:6; 3:7),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245359/the-mongolz-vs-natus-vincere,0.92 : 1.18,8 : 14,0 : 1
+2400756,245393,1,Cache,Falcons,13,100 Thieves,4,CT,10,2,3,2,,,(10:2; 3:2),100 Thieves,yes,https://www.hltv.org/stats/matches/mapstatsid/245393/falcons-vs-100-thieves,1.45 : 0.80,8 : 9,1 : 2
+2400756,245397,2,Mirage,Falcons,11,100 Thieves,13,T,3,9,8,4,,,(3:9; 8:4),Falcons,yes,https://www.hltv.org/stats/matches/mapstatsid/245397/100-thieves-vs-falcons,1.00 : 1.17,11 : 13,0 : 3
+2400756,245404,3,Nuke,Falcons,13,100 Thieves,6,CT,8,4,5,2,,,(8:4; 5:2),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245404/falcons-vs-100-thieves,1.31 : 0.79,13 : 6,0 : 1
+2400757,245394,1,Inferno,BETBOOM,13,Nemiga,6,CT,6,6,7,0,,,(6:6; 7:0),Nemiga,yes,https://www.hltv.org/stats/matches/mapstatsid/245394/betboom-vs-nemiga,1.34 : 0.87,10 : 9,4 : 0
+2400757,245398,2,Nuke,BETBOOM,5,Nemiga,13,T,4,8,1,5,,,(4:8; 1:5),BETBOOM,yes,https://www.hltv.org/stats/matches/mapstatsid/245398/nemiga-vs-betboom,0.79 : 1.25,8 : 9,1 : 0
+2400757,245403,3,Dust2,BETBOOM,8,Nemiga,13,CT,5,7,3,6,,,(5:7; 3:6),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245403/betboom-vs-nemiga,0.91 : 1.26,5 : 15,3 : 1
+2400758,245405,1,Ancient,Spirit,13,Astralis,4,CT,8,4,5,0,,,(8:4; 5:0),Astralis,yes,https://www.hltv.org/stats/matches/mapstatsid/245405/spirit-vs-astralis,1.47 : 0.78,13 : 4,1 : 0
+2400758,245408,2,Mirage,Spirit,13,Astralis,11,T,5,7,8,4,,,(5:7; 8:4),Spirit,yes,https://www.hltv.org/stats/matches/mapstatsid/245408/astralis-vs-spirit,1.11 : 1.01,11 : 13,0 : 2
+2400758,,3,Nuke,Spirit,-,Astralis,-,,,,,,,,,decider,no,,,,
+2400759,245406,1,Ancient,MOUZ,5,FUT,13,CT,3,9,2,4,,,(3:9; 2:4),FUT,yes,https://www.hltv.org/stats/matches/mapstatsid/245406/mouz-vs-fut,1.01 : 1.32,12 : 6,0 : 2
+2400759,245407,2,Mirage,MOUZ,9,FUT,13,T,7,5,2,8,,,(7:5; 2:8),MOUZ,yes,https://www.hltv.org/stats/matches/mapstatsid/245407/fut-vs-mouz,1.05 : 1.12,9 : 13,1 : 2
+2400759,,3,Dust2,MOUZ,-,FUT,-,,,,,,,,,decider,no,,,,
+2400760,245410,1,Mirage,Vitality,13,G2,5,CT,10,2,3,3,,,(10:2; 3:3),G2,yes,https://www.hltv.org/stats/matches/mapstatsid/245410/vitality-vs-g2,1.39 : 0.78,10 : 8,2 : 0
+2400760,245414,2,Dust2,Vitality,7,G2,13,T,4,8,3,5,,,(4:8; 3:5),Vitality,yes,https://www.hltv.org/stats/matches/mapstatsid/245414/g2-vs-vitality,0.83 : 1.27,9 : 11,3 : 1
+2400760,245420,3,Inferno,Vitality,11,G2,13,CT,7,5,4,8,,,(7:5; 4:8),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245420/vitality-vs-g2,1.08 : 1.07,14 : 9,3 : 2
+2400761,245411,1,Ancient,Legacy,13,Natus Vincere,16,CT,6,6,6,6,1,4,(6:6; 6:6) (1:4),Natus Vincere,yes,https://www.hltv.org/stats/matches/mapstatsid/245411/legacy-vs-natus-vincere,0.95 : 1.18,11 : 18,3 : 3
+2400761,245415,2,Mirage,Legacy,2,Natus Vincere,13,T,2,10,0,3,,,(2:10; 0:3),Legacy,yes,https://www.hltv.org/stats/matches/mapstatsid/245415/natus-vincere-vs-legacy,0.70 : 1.44,4 : 11,0 : 1
+2400761,,3,Inferno,Legacy,-,Natus Vincere,-,,,,,,,,,decider,no,,,,
+2400762,245429,1,Ancient,FURIA,13,Ninjas in Pyjamas,11,CT,8,4,5,7,,,(8:4; 5:7),Ninjas in Pyjamas,yes,https://www.hltv.org/stats/matches/mapstatsid/245429/furia-vs-ninjas-in-pyjamas,1.11 : 0.98,9 : 15,3 : 1
+2400762,245433,2,Inferno,FURIA,13,Ninjas in Pyjamas,11,T,7,5,6,6,,,(7:5; 6:6),FURIA,yes,https://www.hltv.org/stats/matches/mapstatsid/245433/ninjas-in-pyjamas-vs-furia,1.18 : 0.96,12 : 12,2 : 2
+2400762,,3,Cache,FURIA,-,Ninjas in Pyjamas,-,,,,,,,,,decider,no,,,,
+2400763,245423,1,Cache,Aurora,17,1win,19,CT,6,6,6,6,5,7,(6:6; 6:6) (5:7),1win,yes,https://www.hltv.org/stats/matches/mapstatsid/245423/aurora-vs-1win,0.96 : 1.17,15 : 20,1 : 1
+2400763,245431,2,Anubis,Aurora,11,1win,13,CT,5,7,6,6,,,(5:7; 6:6),Aurora,yes,https://www.hltv.org/stats/matches/mapstatsid/245431/aurora-vs-1win,1.01 : 1.03,13 : 11,0 : 1
+2400763,,3,Dust2,Aurora,-,1win,-,,,,,,,,,decider,no,,,,
+2400764,245472,1,Cache,Spirit,13,Nemiga,8,CT,7,5,6,3,,,(7:5; 6:3),Nemiga,yes,https://www.hltv.org/stats/matches/mapstatsid/245472/spirit-vs-nemiga,1.25 : 0.91,12 : 9,1 : 1
+2400764,245476,2,Nuke,Spirit,16,Nemiga,12,T,4,8,8,4,4,0,(4:8; 8:4) (4:0),Spirit,yes,https://www.hltv.org/stats/matches/mapstatsid/245476/nemiga-vs-spirit,1.28 : 0.92,16 : 12,2 : 4
+2400764,,3,Dust2,Spirit,-,Nemiga,-,,,,,,,,,decider,no,,,,
+2400765,245473,1,Dust2,MOUZ,13,100 Thieves,9,CT,9,3,4,6,,,(9:3; 4:6),100 Thieves,yes,https://www.hltv.org/stats/matches/mapstatsid/245473/mouz-vs-100-thieves,1.14 : 1.05,11 : 11,4 : 1
+2400765,245475,2,Mirage,MOUZ,5,100 Thieves,13,T,4,8,1,5,,,(4:8; 1:5),MOUZ,yes,https://www.hltv.org/stats/matches/mapstatsid/245475/100-thieves-vs-mouz,0.85 : 1.30,6 : 12,0 : 1
+2400765,245478,3,Inferno,MOUZ,13,100 Thieves,6,CT,10,2,3,4,,,(10:2; 3:4),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245478/mouz-vs-100-thieves,1.27 : 0.93,9 : 9,1 : 1
+2400766,245479,1,Dust2,FUT,13,G2,4,CT,11,1,2,3,,,(11:1; 2:3),G2,yes,https://www.hltv.org/stats/matches/mapstatsid/245479/fut-vs-g2,1.58 : 0.77,10 : 7,0 : 1
+2400766,245481,2,Mirage,FUT,13,G2,6,T,7,5,6,1,,,(7:5; 6:1),FUT,yes,https://www.hltv.org/stats/matches/mapstatsid/245481/g2-vs-fut,1.24 : 0.95,11 : 8,0 : 0
+2400766,,3,Ancient,FUT,-,G2,-,,,,,,,,,decider,no,,,,
+2400767,245480,1,Cache,BETBOOM,11,Legacy,13,CT,6,6,5,7,,,(6:6; 5:7),Legacy,yes,https://www.hltv.org/stats/matches/mapstatsid/245480/betboom-vs-legacy,1.03 : 1.16,13 : 11,1 : 3
+2400767,245482,2,Nuke,BETBOOM,13,Legacy,9,T,6,6,7,3,,,(6:6; 7:3),BETBOOM,yes,https://www.hltv.org/stats/matches/mapstatsid/245482/legacy-vs-betboom,1.14 : 0.98,13 : 9,2 : 0
+2400767,245486,3,Ancient,BETBOOM,10,Legacy,13,CT,5,7,5,6,,,(5:7; 5:6),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245486/betboom-vs-legacy,1.02 : 1.10,15 : 8,0 : 3
+2400768,245483,1,Mirage,Falcons,11,1win,13,CT,8,4,3,9,,,(8:4; 3:9),1win,yes,https://www.hltv.org/stats/matches/mapstatsid/245483/falcons-vs-1win,0.96 : 1.08,11 : 13,2 : 1
+2400768,245488,2,Anubis,Falcons,14,1win,16,CT,4,8,8,4,2,4,(4:8; 8:4) (2:4),Falcons,yes,https://www.hltv.org/stats/matches/mapstatsid/245488/falcons-vs-1win,1.02 : 1.11,16 : 14,2 : 3
+2400768,,3,Dust2,Falcons,-,1win,-,,,,,,,,,decider,no,,,,
+2400769,245491,1,Cache,Vitality,16,Astralis,13,CT,9,3,3,9,4,1,(9:3; 3:9) (4:1),Astralis,yes,https://www.hltv.org/stats/matches/mapstatsid/245491/vitality-vs-astralis,1.23 : 1.10,13 : 16,2 : 4
+2400769,245499,2,Dust2,Vitality,16,Astralis,13,T,6,6,6,6,4,1,(6:6; 6:6) (4:1),Vitality,yes,https://www.hltv.org/stats/matches/mapstatsid/245499/astralis-vs-vitality,1.21 : 0.95,18 : 11,1 : 5
+2400769,,3,Nuke,Vitality,-,Astralis,-,,,,,,,,,decider,no,,,,
+2400770,245496,1,Ancient,FURIA,11,Natus Vincere,13,CT,6,6,5,7,,,(6:6; 5:7),Natus Vincere,yes,https://www.hltv.org/stats/matches/mapstatsid/245496/furia-vs-natus-vincere,0.96 : 1.22,10 : 14,1 : 2
+2400770,245504,2,Inferno,FURIA,13,Natus Vincere,10,T,5,7,8,3,,,(5:7; 8:3),FURIA,yes,https://www.hltv.org/stats/matches/mapstatsid/245504/natus-vincere-vs-furia,1.11 : 0.96,9 : 13,2 : 0
+2400770,245507,3,Mirage,FURIA,13,Natus Vincere,2,CT,10,2,3,0,,,(10:2; 3:0),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245507/furia-vs-natus-vincere,1.57 : 0.62,11 : 4,0 : 0
+2400771,245508,1,Mirage,Aurora,9,Ninjas in Pyjamas,13,CT,6,6,3,7,,,(6:6; 3:7),Ninjas in Pyjamas,yes,https://www.hltv.org/stats/matches/mapstatsid/245508/aurora-vs-ninjas-in-pyjamas,0.88 : 1.27,9 : 13,1 : 3
+2400771,245536,2,Dust2,Aurora,13,Ninjas in Pyjamas,7,T,9,3,4,4,,,(9:3; 4:4),Aurora,yes,https://www.hltv.org/stats/matches/mapstatsid/245536/ninjas-in-pyjamas-vs-aurora,1.29 : 0.82,10 : 10,0 : 0
+2400771,245551,3,Nuke,Aurora,6,Ninjas in Pyjamas,13,CT,6,6,0,7,,,(6:6; 0:7),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245551/aurora-vs-ninjas-in-pyjamas,0.86 : 1.28,10 : 9,0 : 1
+2400772,245625,1,Ancient,MOUZ,13,Nemiga,11,CT,9,3,4,8,,,(9:3; 4:8),Nemiga,yes,https://www.hltv.org/stats/matches/mapstatsid/245625/mouz-vs-nemiga,1.13 : 0.97,11 : 13,0 : 2
+2400772,245628,2,Nuke,MOUZ,4,Nemiga,13,T,2,10,2,3,,,(2:10; 2:3),MOUZ,yes,https://www.hltv.org/stats/matches/mapstatsid/245628/nemiga-vs-mouz,0.70 : 1.48,8 : 9,0 : 0
+2400772,245631,3,Dust2,MOUZ,13,Nemiga,10,CT,6,6,7,4,,,(6:6; 7:4),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245631/mouz-vs-nemiga,1.16 : 0.86,13 : 10,0 : 2
+2400773,245626,1,Mirage,G2,11,Legacy,13,CT,4,8,7,5,,,(4:8; 7:5),Legacy,yes,https://www.hltv.org/stats/matches/mapstatsid/245626/g2-vs-legacy,0.99 : 1.16,10 : 14,2 : 1
+2400773,245629,2,Inferno,G2,16,Legacy,13,T,7,5,5,7,4,1,(7:5; 5:7) (4:1),G2,yes,https://www.hltv.org/stats/matches/mapstatsid/245629/legacy-vs-g2,1.13 : 0.96,15 : 14,1 : 1
+2400773,245632,3,Dust2,G2,13,Legacy,7,CT,9,3,4,4,,,(9:3; 4:4),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245632/g2-vs-legacy,1.33 : 0.86,10 : 10,3 : 2
+2400774,245633,1,Inferno,Natus Vincere,10,Vitality,13,CT,5,7,5,6,,,(5:7; 5:6),Vitality,yes,https://www.hltv.org/stats/matches/mapstatsid/245633/natus-vincere-vs-vitality,1.03 : 1.11,11 : 12,0 : 4
+2400774,245635,2,Anubis,Natus Vincere,13,Vitality,11,T,5,7,8,4,,,(5:7; 8:4),Natus Vincere,yes,https://www.hltv.org/stats/matches/mapstatsid/245635/vitality-vs-natus-vincere,1.16 : 1.09,13 : 11,3 : 1
+2400774,245643,3,Cache,Natus Vincere,12,Vitality,16,CT,5,7,7,5,0,4,(5:7; 7:5) (0:4),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245643/natus-vincere-vs-vitality,1.08 : 1.15,17 : 11,3 : 7
+2400775,245634,1,Ancient,Falcons,6,Ninjas in Pyjamas,13,CT,3,9,3,4,,,(3:9; 3:4),Ninjas in Pyjamas,yes,https://www.hltv.org/stats/matches/mapstatsid/245634/falcons-vs-ninjas-in-pyjamas,0.83 : 1.39,8 : 11,2 : 0
+2400775,245637,2,Dust2,Falcons,7,Ninjas in Pyjamas,13,CT,3,9,4,4,,,(3:9; 4:4),Falcons,yes,https://www.hltv.org/stats/matches/mapstatsid/245637/falcons-vs-ninjas-in-pyjamas,0.91 : 1.24,10 : 10,0 : 0
+2400775,,3,Mirage,Falcons,-,Ninjas in Pyjamas,-,,,,,,,,,decider,no,,,,
+2400776,245661,1,Dust2,FUT,13,Spirit,8,CT,7,5,6,3,,,(7:5; 6:3),Spirit,yes,https://www.hltv.org/stats/matches/mapstatsid/245661/fut-vs-spirit,1.30 : 0.85,14 : 7,1 : 2
+2400776,245668,2,Cache,FUT,4,Spirit,13,T,4,8,0,5,,,(4:8; 0:5),FUT,yes,https://www.hltv.org/stats/matches/mapstatsid/245668/spirit-vs-fut,0.82 : 1.37,4 : 13,1 : 0
+2400776,245674,3,Anubis,FUT,13,Spirit,9,CT,6,6,7,3,,,(6:6; 7:3),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245674/fut-vs-spirit,1.20 : 0.92,11 : 11,1 : 0
+2400777,245644,1,Mirage,Astralis,13,BETBOOM,2,CT,10,2,3,0,,,(10:2; 3:0),BETBOOM,yes,https://www.hltv.org/stats/matches/mapstatsid/245644/astralis-vs-betboom,1.55 : 0.57,11 : 4,0 : 0
+2400777,245655,2,Cache,Astralis,3,BETBOOM,13,T,3,9,0,4,,,(3:9; 0:4),Astralis,yes,https://www.hltv.org/stats/matches/mapstatsid/245655/betboom-vs-astralis,0.77 : 1.48,4 : 12,0 : 1
+2400777,245666,3,Dust2,Astralis,11,BETBOOM,13,CT,9,3,2,10,,,(9:3; 2:10),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245666/astralis-vs-betboom,1.00 : 1.10,11 : 13,2 : 1
+2400778,245687,1,Cache,FURIA,13,1win,1,CT,11,1,2,0,,,(11:1; 2:0),1win,yes,https://www.hltv.org/stats/matches/mapstatsid/245687/furia-vs-1win,1.71 : 0.55,11 : 3,2 : 0
+2400778,245700,2,Dust2,FURIA,13,1win,6,T,9,3,4,3,,,(9:3; 4:3),FURIA,yes,https://www.hltv.org/stats/matches/mapstatsid/245700/1win-vs-furia,1.31 : 0.79,10 : 9,0 : 1
+2400778,,3,Mirage,FURIA,-,1win,-,,,,,,,,,decider,no,,,,
+2400779,245673,1,Nuke,Aurora,13,100 Thieves,11,T,6,6,7,5,,,(6:6; 7:5),Aurora,yes,https://www.hltv.org/stats/matches/mapstatsid/245673/100-thieves-vs-aurora,1.19 : 0.96,14 : 10,1 : 0
+2400779,245689,2,Dust2,Aurora,13,100 Thieves,9,CT,5,7,8,2,,,(5:7; 8:2),100 Thieves,yes,https://www.hltv.org/stats/matches/mapstatsid/245689/aurora-vs-100-thieves,1.20 : 0.98,13 : 9,1 : 1
+2400779,,3,Inferno,Aurora,-,100 Thieves,-,,,,,,,,,decider,no,,,,
+2400780,245782,1,Dust2,Ninjas in Pyjamas,6,Vitality,13,T,4,8,2,5,,,(4:8; 2:5),Vitality,yes,https://www.hltv.org/stats/matches/mapstatsid/245782/vitality-vs-ninjas-in-pyjamas,0.90 : 1.33,6 : 13,2 : 0
+2400780,245784,2,Nuke,Ninjas in Pyjamas,5,Vitality,13,T,2,10,3,3,,,(2:10; 3:3),Ninjas in Pyjamas,yes,https://www.hltv.org/stats/matches/mapstatsid/245784/vitality-vs-ninjas-in-pyjamas,0.72 : 1.47,5 : 13,2 : 2
+2400780,,3,Cache,Ninjas in Pyjamas,-,Vitality,-,,,,,,,,,decider,no,,,,
+2400781,245783,1,Mirage,Nemiga,7,Legacy,13,CT,3,9,4,4,,,(3:9; 4:4),Legacy,yes,https://www.hltv.org/stats/matches/mapstatsid/245783/nemiga-vs-legacy,0.78 : 1.30,8 : 12,0 : 1
+2400781,245785,2,Ancient,Nemiga,11,Legacy,13,T,5,7,6,6,,,(5:7; 6:6),Nemiga,yes,https://www.hltv.org/stats/matches/mapstatsid/245785/legacy-vs-nemiga,0.98 : 1.23,9 : 15,5 : 1
+2400781,,3,Dust2,Nemiga,-,Legacy,-,,,,,,,,,decider,no,,,,
+2400782,245786,1,Inferno,1win,3,MOUZ,13,CT,3,9,0,4,,,(3:9; 0:4),MOUZ,yes,https://www.hltv.org/stats/matches/mapstatsid/245786/1win-vs-mouz,0.64 : 1.38,4 : 12,0 : 1
+2400782,245789,2,Cache,1win,13,MOUZ,5,T,10,2,3,3,,,(10:2; 3:3),1win,yes,https://www.hltv.org/stats/matches/mapstatsid/245789/mouz-vs-1win,1.42 : 0.80,10 : 8,1 : 1
+2400782,245798,3,Dust2,1win,13,MOUZ,11,CT,9,3,4,8,,,(9:3; 4:8),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245798/1win-vs-mouz,1.10 : 0.98,11 : 13,1 : 2
+2400783,245787,1,Mirage,Natus Vincere,13,BETBOOM,11,CT,6,6,7,5,,,(6:6; 7:5),BETBOOM,yes,https://www.hltv.org/stats/matches/mapstatsid/245787/natus-vincere-vs-betboom,1.22 : 0.94,17 : 7,1 : 3
+2400783,245794,2,Ancient,Natus Vincere,16,BETBOOM,12,T,9,3,3,9,4,0,(9:3; 3:9) (4:0),Natus Vincere,yes,https://www.hltv.org/stats/matches/mapstatsid/245794/betboom-vs-natus-vincere,1.18 : 0.91,10 : 18,2 : 0
+2400783,,3,Anubis,Natus Vincere,-,BETBOOM,-,,,,,,,,,decider,no,,,,
+2400784,245809,1,Nuke,G2,16,Spirit,14,CT,8,4,4,8,4,2,(8:4; 4:8) (4:2),Spirit,yes,https://www.hltv.org/stats/matches/mapstatsid/245809/g2-vs-spirit,1.17 : 0.92,14 : 16,1 : 1
+2400784,245822,2,Ancient,G2,13,Spirit,11,T,6,6,7,5,,,(6:6; 7:5),G2,yes,https://www.hltv.org/stats/matches/mapstatsid/245822/spirit-vs-g2,1.12 : 1.05,15 : 9,2 : 2
+2400784,,3,Dust2,G2,-,Spirit,-,,,,,,,,,decider,no,,,,
+2400785,245806,1,Dust2,Aurora,13,Falcons,11,T,9,3,4,8,,,(9:3; 4:8),Aurora,yes,https://www.hltv.org/stats/matches/mapstatsid/245806/falcons-vs-aurora,1.11 : 1.06,14 : 10,3 : 1
+2400785,245815,2,Inferno,Aurora,14,Falcons,16,CT,6,6,6,6,2,4,(6:6; 6:6) (2:4),Falcons,yes,https://www.hltv.org/stats/matches/mapstatsid/245815/aurora-vs-falcons,0.93 : 1.14,13 : 17,4 : 2
+2400785,245829,3,Cache,Aurora,13,Falcons,10,T,7,5,6,5,,,(7:5; 6:5),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245829/falcons-vs-aurora,1.16 : 0.97,10 : 12,3 : 2
+2400786,245904,1,Inferno,Ninjas in Pyjamas,5,Legacy,13,CT,5,7,0,6,,,(5:7; 0:6),Legacy,yes,https://www.hltv.org/stats/matches/mapstatsid/245904/ninjas-in-pyjamas-vs-legacy,0.71 : 1.41,6 : 12,1 : 2
+2400786,245905,2,Ancient,Ninjas in Pyjamas,13,Legacy,10,T,7,5,6,5,,,(7:5; 6:5),Ninjas in Pyjamas,yes,https://www.hltv.org/stats/matches/mapstatsid/245905/legacy-vs-ninjas-in-pyjamas,1.15 : 0.94,16 : 6,2 : 3
+2400786,245906,3,Mirage,Ninjas in Pyjamas,22,Legacy,18,CT,9,3,3,9,10,6,(9:3; 3:9) (10:6),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245906/ninjas-in-pyjamas-vs-legacy,1.16 : 0.94,21 : 19,3 : 1
+2400787,245915,1,Dust2,Natus Vincere,13,Aurora,5,CT,7,5,6,0,,,(7:5; 6:0),Aurora,yes,https://www.hltv.org/stats/matches/mapstatsid/245915/natus-vincere-vs-aurora,1.32 : 0.86,10 : 8,3 : 1
+2400787,245925,2,Mirage,Natus Vincere,13,Aurora,9,T,4,8,9,1,,,(4:8; 9:1),Natus Vincere,yes,https://www.hltv.org/stats/matches/mapstatsid/245925/aurora-vs-natus-vincere,1.28 : 0.92,16 : 6,2 : 0
+2400787,,3,Anubis,Natus Vincere,-,Aurora,-,,,,,,,,,decider,no,,,,
+2400788,245934,1,Ancient,MOUZ,13,Spirit,9,CT,6,6,7,3,,,(6:6; 7:3),Spirit,yes,https://www.hltv.org/stats/matches/mapstatsid/245934/mouz-vs-spirit,1.21 : 1.03,12 : 10,3 : 1
+2400788,245941,2,Mirage,MOUZ,2,Spirit,13,T,2,10,0,3,,,(2:10; 0:3),MOUZ,yes,https://www.hltv.org/stats/matches/mapstatsid/245941/spirit-vs-mouz,0.66 : 1.62,2 : 13,1 : 1
+2400788,245950,3,Dust2,MOUZ,9,Spirit,13,CT,7,5,2,8,,,(7:5; 2:8),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/245950/mouz-vs-spirit,0.95 : 1.22,9 : 13,0 : 1
+2400789,246234,1,Nuke,G2,13,Ninjas in Pyjamas,10,CT,7,5,6,5,,,(7:5; 6:5),Ninjas in Pyjamas,yes,https://www.hltv.org/stats/matches/mapstatsid/246234/g2-vs-ninjas-in-pyjamas,1.24 : 0.91,12 : 11,2 : 4
+2400789,246239,2,Anubis,G2,13,Ninjas in Pyjamas,9,T,8,4,5,5,,,(8:4; 5:5),G2,yes,https://www.hltv.org/stats/matches/mapstatsid/246239/ninjas-in-pyjamas-vs-g2,1.22 : 1.02,14 : 8,2 : 3
+2400789,,3,Ancient,G2,-,Ninjas in Pyjamas,-,,,,,,,,,decider,no,,,,
+2400790,246246,1,Ancient,FUT,10,Natus Vincere,13,CT,4,8,6,5,,,(4:8; 6:5),Natus Vincere,yes,https://www.hltv.org/stats/matches/mapstatsid/246246/fut-vs-natus-vincere,0.89 : 1.17,12 : 11,0 : 1
+2400790,246248,2,Dust2,FUT,11,Natus Vincere,13,T,4,8,7,5,,,(4:8; 7:5),FUT,yes,https://www.hltv.org/stats/matches/mapstatsid/246248/natus-vincere-vs-fut,1.07 : 1.10,13 : 11,0 : 3
+2400790,,3,Nuke,FUT,-,Natus Vincere,-,,,,,,,,,decider,no,,,,
+2400791,246272,1,Cache,Vitality,11,1win,13,CT,7,5,4,8,,,(7:5; 4:8),1win,yes,https://www.hltv.org/stats/matches/mapstatsid/246272/vitality-vs-1win,0.96 : 1.07,10 : 14,0 : 0
+2400791,246275,2,Inferno,Vitality,7,1win,13,CT,7,5,0,8,,,(7:5; 0:8),Vitality,yes,https://www.hltv.org/stats/matches/mapstatsid/246275/vitality-vs-1win,0.93 : 1.20,12 : 8,1 : 1
+2400791,,3,Mirage,Vitality,-,1win,-,,,,,,,,,decider,no,,,,
+2400792,246278,1,Ancient,FURIA,10,Spirit,13,CT,7,5,3,8,,,(7:5; 3:8),Spirit,yes,https://www.hltv.org/stats/matches/mapstatsid/246278/furia-vs-spirit,0.99 : 1.25,5 : 18,4 : 1
+2400792,246283,2,Dust2,FURIA,16,Spirit,14,T,9,3,3,9,4,2,(9:3; 3:9) (4:2),FURIA,yes,https://www.hltv.org/stats/matches/mapstatsid/246283/spirit-vs-furia,1.08 : 1.09,17 : 13,3 : 0
+2400792,246286,3,Mirage,FURIA,13,Spirit,8,CT,6,6,7,2,,,(6:6; 7:2),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/246286/furia-vs-spirit,1.25 : 0.79,13 : 8,0 : 2
+2400793,246307,1,Mirage,G2,9,Natus Vincere,13,CT,6,6,3,7,,,(6:6; 3:7),Natus Vincere,yes,https://www.hltv.org/stats/matches/mapstatsid/246307/g2-vs-natus-vincere,0.84 : 1.26,8 : 14,3 : 0
+2400793,246309,2,Dust2,G2,4,Natus Vincere,13,T,3,9,1,4,,,(3:9; 1:4),G2,yes,https://www.hltv.org/stats/matches/mapstatsid/246309/natus-vincere-vs-g2,0.77 : 1.48,2 : 15,1 : 2
+2400793,,3,Ancient,G2,-,Natus Vincere,-,,,,,,,,,decider,no,,,,
+2400794,246315,1,Cache,1win,2,FURIA,13,T,2,10,0,3,,,(2:10; 0:3),1win,yes,https://www.hltv.org/stats/matches/mapstatsid/246315/furia-vs-1win,0.75 : 1.54,5 : 10,1 : 2
+2400794,246318,2,Dust2,1win,9,FURIA,13,CT,5,7,4,6,,,(5:7; 4:6),FURIA,yes,https://www.hltv.org/stats/matches/mapstatsid/246318/1win-vs-furia,0.94 : 1.16,12 : 10,1 : 2
+2400794,,3,Mirage,1win,-,FURIA,-,,,,,,,,,decider,no,,,,
+2400795,246337,1,Mirage,G2,9,1win,13,CT,6,6,3,7,,,(6:6; 3:7),1win,yes,https://www.hltv.org/stats/matches/mapstatsid/246337/g2-vs-1win,0.90 : 1.16,10 : 12,1 : 0
+2400795,246338,2,Ancient,G2,13,1win,6,T,7,5,6,1,,,(7:5; 6:1),G2,yes,https://www.hltv.org/stats/matches/mapstatsid/246338/1win-vs-g2,1.24 : 0.89,10 : 9,1 : 0
+2400795,246339,3,Dust2,G2,13,1win,11,CT,7,5,6,6,,,(7:5; 6:6),decider,yes,https://www.hltv.org/stats/matches/mapstatsid/246339/g2-vs-1win,1.16 : 0.98,18 : 6,1 : 1
+2400796,246340,1,Dust2,Natus Vincere,5,FURIA,13,CT,2,10,3,3,,,(2:10; 3:3),FURIA,yes,https://www.hltv.org/stats/matches/mapstatsid/246340/natus-vincere-vs-furia,0.80 : 1.38,7 : 11,0 : 3
+2400796,246342,2,Ancient,Natus Vincere,7,FURIA,13,T,3,9,4,4,,,(3:9; 4:4),Natus Vincere,yes,https://www.hltv.org/stats/matches/mapstatsid/246342/furia-vs-natus-vincere,0.81 : 1.24,7 : 12,0 : 1
+2400796,246344,3,Inferno,Natus Vincere,13,FURIA,8,CT,8,4,5,4,,,(8:4; 5:4),FURIA,yes,https://www.hltv.org/stats/matches/mapstatsid/246344/natus-vincere-vs-furia,1.23 : 0.86,14 : 7,2 : 2
+2400796,246346,4,Cache,Natus Vincere,4,FURIA,13,T,3,9,1,4,,,(3:9; 1:4),Natus Vincere,yes,https://www.hltv.org/stats/matches/mapstatsid/246346/furia-vs-natus-vincere,0.78 : 1.34,8 : 9,2 : 1
+2400796,,5,Mirage,Natus Vincere,-,FURIA,-,,,,,,,,,decider,no,,,,

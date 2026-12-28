@@ -1,0 +1,11 @@
+node_modules/
+
+# cached raw HTML from HLTV (hundreds of MB) - re-creatable with the scraper
+data/html/
+data/queue.json
+data/receiver.log
+
+# clean data + list of injected issues; kept private until the data quality investigation is done
+data/_answer_key/
+
+scraper/_probe*.js

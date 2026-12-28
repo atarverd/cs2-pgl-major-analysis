@@ -1,0 +1,241 @@
+event_id,event_name,team_id,team_name,hltv_rank_at_event_start,vrs_rank_at_event_start,qualified_via,player_id,player_nickname,player_country,coach
+9303,PGL Major Singapore 2026 Stage 1,12467,PARIVISION,#13,#13,VRS (Europe),8528,HObbit,Kazakhstan,dastan
+9303,PGL Major Singapore 2026 Stage 1,12467,PARIVISION,#13,#13,VRS (Europe),12732,FL1T,Russia,dastan
+9303,PGL Major Singapore 2026 Stage 1,12467,PARIVISION,#13,#13,VRS (Europe),13776,Jame,Russia,dastan
+9303,PGL Major Singapore 2026 Stage 1,12467,PARIVISION,#13,#13,VRS (Europe),22471,xiELO,Russia,dastan
+9303,PGL Major Singapore 2026 Stage 1,12467,PARIVISION,#13,#13,VRS (Europe),23685,zweih,Russia,dastan
+9303,PGL Major Singapore 2026 Stage 1,5973,Liquid,#17,#15,VRS (Americas),8520,NAF,Canada,flashie
+9303,PGL Major Singapore 2026 Stage 1,5973,Liquid,#17,#15,VRS (Americas),8738,EliGE,United States,flashie
+9303,PGL Major Singapore 2026 Stage 1,5973,Liquid,#17,#15,VRS (Americas),11617,malbsMd,Guatemala,flashie
+9303,PGL Major Singapore 2026 Stage 1,5973,Liquid,#17,#15,VRS (Americas),11630,JT,South Africa,flashie
+9303,PGL Major Singapore 2026 Stage 1,5973,Liquid,#17,#15,VRS (Americas),24203,Jorko,Bulgaria,flashie
+9303,PGL Major Singapore 2026 Stage 1,9996,9z,#18,#35,VRS (Americas),12092,max,Uruguay,BIT
+9303,PGL Major Singapore 2026 Stage 1,9996,9z,#18,#35,VRS (Americas),14736,dgt,Uruguay,BIT
+9303,PGL Major Singapore 2026 Stage 1,9996,9z,#18,#35,VRS (Americas),20394,luchov,Argentina,BIT
+9303,PGL Major Singapore 2026 Stage 1,9996,9z,#18,#35,VRS (Americas),20939,history,Brazil,BIT
+9303,PGL Major Singapore 2026 Stage 1,9996,9z,#18,#35,VRS (Americas),22613,HUASOPEEK,Chile,BIT
+9303,PGL Major Singapore 2026 Stage 1,6667,FaZe,#20,#25,VRS (Europe),9960,frozen,Slovakia,enkay J
+9303,PGL Major Singapore 2026 Stage 1,6667,FaZe,#20,#25,VRS (Europe),10394,Twistzz,Canada,enkay J
+9303,PGL Major Singapore 2026 Stage 1,6667,FaZe,#20,#25,VRS (Europe),21972,Neityu,France,enkay J
+9303,PGL Major Singapore 2026 Stage 1,6667,FaZe,#20,#25,VRS (Europe),22383,jcobbb,Poland,enkay J
+9303,PGL Major Singapore 2026 Stage 1,6667,FaZe,#20,#25,VRS (Europe),22866,JBOEN,Denmark,enkay J
+9303,PGL Major Singapore 2026 Stage 1,11251,Eternal Fire,#21,#23,VRS (Europe),16811,MisteM,South Africa,Fabre
+9303,PGL Major Singapore 2026 Stage 1,11251,Eternal Fire,#21,#23,VRS (Europe),20123,regali,Romania,Fabre
+9303,PGL Major Singapore 2026 Stage 1,11251,Eternal Fire,#21,#23,VRS (Europe),20968,soulfly,Türkiye,Fabre
+9303,PGL Major Singapore 2026 Stage 1,11251,Eternal Fire,#21,#23,VRS (Europe),21452,Kvem,Ukraine,Fabre
+9303,PGL Major Singapore 2026 Stage 1,11251,Eternal Fire,#21,#23,VRS (Europe),22361,jottAAA,Türkiye,Fabre
+9303,PGL Major Singapore 2026 Stage 1,4411,Ninjas in Pyjamas,#22,#21,VRS (Europe),10994,stavn,Denmark,Xizt
+9303,PGL Major Singapore 2026 Stage 1,4411,Ninjas in Pyjamas,#22,#21,VRS (Europe),14148,sjuush,Denmark,Xizt
+9303,PGL Major Singapore 2026 Stage 1,4411,Ninjas in Pyjamas,#22,#21,VRS (Europe),19899,Krimbo,Germany,Xizt
+9303,PGL Major Singapore 2026 Stage 1,4411,Ninjas in Pyjamas,#22,#21,VRS (Europe),20878,adamb,Sweden,Xizt
+9303,PGL Major Singapore 2026 Stage 1,4411,Ninjas in Pyjamas,#22,#21,VRS (Europe),23372,xKacpersky,Poland,Xizt
+9303,PGL Major Singapore 2026 Stage 1,12376,M80,#24,#27,VRS (Americas),15370,slaxz-,Germany,dephh
+9303,PGL Major Singapore 2026 Stage 1,12376,M80,#24,#27,VRS (Americas),16599,Swisher,United States,dephh
+9303,PGL Major Singapore 2026 Stage 1,12376,M80,#24,#27,VRS (Americas),20104,s1n,Germany,dephh
+9303,PGL Major Singapore 2026 Stage 1,12376,M80,#24,#27,VRS (Americas),21665,JBa,United States,dephh
+9303,PGL Major Singapore 2026 Stage 1,12376,M80,#24,#27,VRS (Americas),22921,Lake,United States,dephh
+9303,PGL Major Singapore 2026 Stage 1,7175,HEROIC,#25,#18,VRS (Europe),13666,Brollan,Sweden,Snappi
+9303,PGL Major Singapore 2026 Stage 1,7175,HEROIC,#25,#18,VRS (Europe),20119,nilo,Sweden,Snappi
+9303,PGL Major Singapore 2026 Stage 1,7175,HEROIC,#25,#18,VRS (Europe),21163,susp,Sweden,Snappi
+9303,PGL Major Singapore 2026 Stage 1,7175,HEROIC,#25,#18,VRS (Europe),21239,MartinezSa,Spain,Snappi
+9303,PGL Major Singapore 2026 Stage 1,7175,HEROIC,#25,#18,VRS (Europe),21983,Chr1zN,Denmark,Snappi
+9303,PGL Major Singapore 2026 Stage 1,8474,100 Thieves,#33,#17,VRS (Europe),7592,device,Denmark,gla1ve
+9303,PGL Major Singapore 2026 Stage 1,8474,100 Thieves,#33,#17,VRS (Europe),8183,rain,Norway,gla1ve
+9303,PGL Major Singapore 2026 Stage 1,8474,100 Thieves,#33,#17,VRS (Europe),21816,Gizmy,United Kingdom,gla1ve
+9303,PGL Major Singapore 2026 Stage 1,8474,100 Thieves,#33,#17,VRS (Europe),22695,sirah,Denmark,gla1ve
+9303,PGL Major Singapore 2026 Stage 1,8474,100 Thieves,#33,#17,VRS (Europe),23397,poiii,Sweden,gla1ve
+9303,PGL Major Singapore 2026 Stage 1,13926,DENDELE,#34,#28,VRS (Americas),20558,gafolo,Brazil,coachi
+9303,PGL Major Singapore 2026 Stage 1,13926,DENDELE,#34,#28,VRS (Americas),21170,koala,Brazil,coachi
+9303,PGL Major Singapore 2026 Stage 1,13926,DENDELE,#34,#28,VRS (Americas),21221,maxxkor,Argentina,coachi
+9303,PGL Major Singapore 2026 Stage 1,13926,DENDELE,#34,#28,VRS (Americas),21921,rdnzao,Brazil,coachi
+9303,PGL Major Singapore 2026 Stage 1,13926,DENDELE,#34,#28,VRS (Americas),22911,doc,Brazil,coachi
+9303,PGL Major Singapore 2026 Stage 1,12878,BC.Game,#42,#46,VRS (Asia),7998,s1mple,Ukraine,TaZ
+9303,PGL Major Singapore 2026 Stage 1,12878,BC.Game,#42,#46,VRS (Asia),9032,Magisk,Denmark,TaZ
+9303,PGL Major Singapore 2026 Stage 1,12878,BC.Game,#42,#46,VRS (Asia),18545,asap,Australia,TaZ
+9303,PGL Major Singapore 2026 Stage 1,12878,BC.Game,#42,#46,VRS (Asia),20903,Senzu,Mongolia,TaZ
+9303,PGL Major Singapore 2026 Stage 1,12878,BC.Game,#42,#46,VRS (Asia),21001,mzinho,Mongolia,TaZ
+9303,PGL Major Singapore 2026 Stage 1,12257,Wildcard,#46,#42,VRS (Americas),8311,nEMANHA,Serbia,splawik
+9303,PGL Major Singapore 2026 Stage 1,12257,Wildcard,#46,#42,VRS (Americas),17353,Cxzi,United States,splawik
+9303,PGL Major Singapore 2026 Stage 1,12257,Wildcard,#46,#42,VRS (Americas),17378,reck,United States,splawik
+9303,PGL Major Singapore 2026 Stage 1,12257,Wildcard,#46,#42,VRS (Americas),18838,HexT,Canada,splawik
+9303,PGL Major Singapore 2026 Stage 1,12257,Wildcard,#46,#42,VRS (Americas),20018,fr3nd,Poland,splawik
+9303,PGL Major Singapore 2026 Stage 1,8840,Lynn Vision,#47,#61,VRS (Asia),16551,Westmelon,China,GUM
+9303,PGL Major Singapore 2026 Stage 1,8840,Lynn Vision,#47,#61,VRS (Asia),18744,z4KR,China,GUM
+9303,PGL Major Singapore 2026 Stage 1,8840,Lynn Vision,#47,#61,VRS (Asia),20254,Starry,China,GUM
+9303,PGL Major Singapore 2026 Stage 1,8840,Lynn Vision,#47,#61,VRS (Asia),22922,EmiliaQAQ,China,GUM
+9303,PGL Major Singapore 2026 Stage 1,8840,Lynn Vision,#47,#61,VRS (Asia),23100,C4LLM3SU3,China,GUM
+9303,PGL Major Singapore 2026 Stage 1,9455,Imperial,#51,#37,VRS (Americas),10566,chelo,Brazil,tacitus
+9303,PGL Major Singapore 2026 Stage 1,9455,Imperial,#51,#37,VRS (Americas),12822,VINI,Brazil,tacitus
+9303,PGL Major Singapore 2026 Stage 1,9455,Imperial,#51,#37,VRS (Americas),20183,decenty,Brazil,tacitus
+9303,PGL Major Singapore 2026 Stage 1,9455,Imperial,#51,#37,VRS (Americas),22564,noway,Brazil,tacitus
+9303,PGL Major Singapore 2026 Stage 1,9455,Imperial,#51,#37,VRS (Americas),22965,saadzin,Brazil,tacitus
+9303,PGL Major Singapore 2026 Stage 1,12646,Chinggis Warriors,#58,#56,VRS (Asia),18638,sk0R,Mongolia,Redka
+9303,PGL Major Singapore 2026 Stage 1,12646,Chinggis Warriors,#58,#56,VRS (Asia),19229,ROUX,Mongolia,Redka
+9303,PGL Major Singapore 2026 Stage 1,12646,Chinggis Warriors,#58,#56,VRS (Asia),19537,cool4st,Mongolia,Redka
+9303,PGL Major Singapore 2026 Stage 1,12646,Chinggis Warriors,#58,#56,VRS (Asia),21428,fury5k,Mongolia,Redka
+9303,PGL Major Singapore 2026 Stage 1,12646,Chinggis Warriors,#58,#56,VRS (Asia),25510,tikuak,Mongolia,Redka
+9303,PGL Major Singapore 2026 Stage 1,12774,FlyQuest,#61,#44,VRS (Asia),4679,jks,Australia,AZR
+9303,PGL Major Singapore 2026 Stage 1,12774,FlyQuest,#61,#44,VRS (Asia),11139,aliStair,Australia,AZR
+9303,PGL Major Singapore 2026 Stage 1,12774,FlyQuest,#61,#44,VRS (Asia),11140,INS,Australia,AZR
+9303,PGL Major Singapore 2026 Stage 1,12774,FlyQuest,#61,#44,VRS (Asia),17384,Vexite,Australia,AZR
+9303,PGL Major Singapore 2026 Stage 1,12774,FlyQuest,#61,#44,VRS (Asia),18214,nettik,New Zealand,AZR
+9304,PGL Major Singapore 2026 Stage 2,4608,Natus Vincere,#8,#7,VRS (Europe),9816,Aleksib,Finland,B1ad3
+9304,PGL Major Singapore 2026 Stage 2,4608,Natus Vincere,#8,#7,VRS (Europe),14759,iM,Romania,B1ad3
+9304,PGL Major Singapore 2026 Stage 2,4608,Natus Vincere,#8,#7,VRS (Europe),18987,b1t,Ukraine,B1ad3
+9304,PGL Major Singapore 2026 Stage 2,4608,Natus Vincere,#8,#7,VRS (Europe),20127,w0nderful,Ukraine,B1ad3
+9304,PGL Major Singapore 2026 Stage 2,4608,Natus Vincere,#8,#7,VRS (Europe),22673,makazze,Kosovo,B1ad3
+9304,PGL Major Singapore 2026 Stage 2,7969,Nemiga,#9,#10,VRS (Europe),19920,KaiR0N-,Russia,boX
+9304,PGL Major Singapore 2026 Stage 2,7969,Nemiga,#9,#10,VRS (Europe),20387,Xant3r,Russia,boX
+9304,PGL Major Singapore 2026 Stage 2,7969,Nemiga,#9,#10,VRS (Europe),22864,robo,Russia,boX
+9304,PGL Major Singapore 2026 Stage 2,7969,Nemiga,#9,#10,VRS (Europe),23317,khaN,Kazakhstan,boX
+9304,PGL Major Singapore 2026 Stage 2,7969,Nemiga,#9,#10,VRS (Europe),23319,syph0,Kazakhstan,boX
+9304,PGL Major Singapore 2026 Stage 2,6248,The MongolZ,#10,#8,VRS (Asia),15072,nin9,Mongolia,maaRaa
+9304,PGL Major Singapore 2026 Stage 2,6248,The MongolZ,#10,#8,VRS (Asia),20194,bLitz,Mongolia,maaRaa
+9304,PGL Major Singapore 2026 Stage 2,6248,The MongolZ,#10,#8,VRS (Asia),20275,Techno,Mongolia,maaRaa
+9304,PGL Major Singapore 2026 Stage 2,6248,The MongolZ,#10,#8,VRS (Asia),21809,910,Mongolia,maaRaa
+9304,PGL Major Singapore 2026 Stage 2,6248,The MongolZ,#10,#8,VRS (Asia),23402,cobrazera,Mongolia,maaRaa
+9304,PGL Major Singapore 2026 Stage 2,13286,FUT,#11,#11,VRS (Europe),19164,SunPayus,Spain,coolio
+9304,PGL Major Singapore 2026 Stage 2,13286,FUT,#11,#11,VRS (Europe),19187,xfl0ud,Türkiye,coolio
+9304,PGL Major Singapore 2026 Stage 2,13286,FUT,#11,#11,VRS (Europe),20584,dem0n,Ukraine,coolio
+9304,PGL Major Singapore 2026 Stage 2,13286,FUT,#11,#11,VRS (Europe),22203,Krabeni,Kosovo,coolio
+9304,PGL Major Singapore 2026 Stage 2,13286,FUT,#11,#11,VRS (Europe),23553,dziugss,Lithuania,coolio
+9304,PGL Major Singapore 2026 Stage 2,5995,G2,#12,#13,VRS (Europe),3972,huNter-,Bosnia and Herzegovina,sAw
+9304,PGL Major Singapore 2026 Stage 2,5995,G2,#12,#13,VRS (Europe),9436,NertZ,Israel,sAw
+9304,PGL Major Singapore 2026 Stage 2,5995,G2,#12,#13,VRS (Europe),20425,r1nkle,Ukraine,sAw
+9304,PGL Major Singapore 2026 Stage 2,5995,G2,#12,#13,VRS (Europe),20447,HeavyGod,Israel,sAw
+9304,PGL Major Singapore 2026 Stage 2,5995,G2,#12,#13,VRS (Europe),21062,MATYS,Slovakia,sAw
+9304,PGL Major Singapore 2026 Stage 2,12467,PARIVISION,#13,#12,Stage 1,8528,HObbit,Kazakhstan,dastan
+9304,PGL Major Singapore 2026 Stage 2,12467,PARIVISION,#13,#12,Stage 1,12732,FL1T,Russia,dastan
+9304,PGL Major Singapore 2026 Stage 2,12467,PARIVISION,#13,#12,Stage 1,13776,Jame,Russia,dastan
+9304,PGL Major Singapore 2026 Stage 2,12467,PARIVISION,#13,#12,Stage 1,22471,xiELO,Russia,dastan
+9304,PGL Major Singapore 2026 Stage 2,12467,PARIVISION,#13,#12,Stage 1,23685,zweih,Russia,dastan
+9304,PGL Major Singapore 2026 Stage 2,10621,1win,#14,#17,VRS (Europe),16555,Ax1Le,Russia,groove
+9304,PGL Major Singapore 2026 Stage 2,10621,1win,#14,#17,VRS (Europe),16921,nafany,Russia,groove
+9304,PGL Major Singapore 2026 Stage 2,10621,1win,#14,#17,VRS (Europe),19235,BELCHONOKK,Russia,groove
+9304,PGL Major Singapore 2026 Stage 2,10621,1win,#14,#17,VRS (Europe),20101,fame,Russia,groove
+9304,PGL Major Singapore 2026 Stage 2,10621,1win,#14,#17,VRS (Europe),21348,ArtFr0st,Russia,groove
+9304,PGL Major Singapore 2026 Stage 2,9215,MIBR,#16,#20,VRS (Americas),19310,LNZ,Sweden,LETN1
+9304,PGL Major Singapore 2026 Stage 2,9215,MIBR,#16,#20,VRS (Americas),19694,nqz,Brazil,LETN1
+9304,PGL Major Singapore 2026 Stage 2,9215,MIBR,#16,#20,VRS (Americas),21037,insani,Brazil,LETN1
+9304,PGL Major Singapore 2026 Stage 2,9215,MIBR,#16,#20,VRS (Americas),21288,venomzera,Brazil,LETN1
+9304,PGL Major Singapore 2026 Stage 2,9215,MIBR,#16,#20,VRS (Americas),22570,tomaszin,Argentina,LETN1
+9304,PGL Major Singapore 2026 Stage 2,5973,Liquid,#17,#15,Stage 1,8520,NAF,Canada,flashie
+9304,PGL Major Singapore 2026 Stage 2,5973,Liquid,#17,#15,Stage 1,8738,EliGE,United States,flashie
+9304,PGL Major Singapore 2026 Stage 2,5973,Liquid,#17,#15,Stage 1,11617,malbsMd,Guatemala,flashie
+9304,PGL Major Singapore 2026 Stage 2,5973,Liquid,#17,#15,Stage 1,11630,JT,South Africa,flashie
+9304,PGL Major Singapore 2026 Stage 2,5973,Liquid,#17,#15,Stage 1,24203,Jorko,Bulgaria,flashie
+9304,PGL Major Singapore 2026 Stage 2,6665,Astralis,#19,#19,VRS (Europe),16726,phzy,Sweden,NEO
+9304,PGL Major Singapore 2026 Stage 2,6665,Astralis,#19,#19,VRS (Europe),16820,siuhy,Poland,NEO
+9304,PGL Major Singapore 2026 Stage 2,6665,Astralis,#19,#19,VRS (Europe),20304,Staehr,Denmark,NEO
+9304,PGL Major Singapore 2026 Stage 2,6665,Astralis,#19,#19,VRS (Europe),20417,Anlelele,Vietnam,NEO
+9304,PGL Major Singapore 2026 Stage 2,6665,Astralis,#19,#19,VRS (Europe),21217,ryu,Lithuania,NEO
+9304,PGL Major Singapore 2026 Stage 2,11251,Eternal Fire,#21,#21,Stage 1,16811,MisteM,South Africa,Fabre
+9304,PGL Major Singapore 2026 Stage 2,11251,Eternal Fire,#21,#21,Stage 1,20123,regali,Romania,Fabre
+9304,PGL Major Singapore 2026 Stage 2,11251,Eternal Fire,#21,#21,Stage 1,20968,soulfly,Türkiye,Fabre
+9304,PGL Major Singapore 2026 Stage 2,11251,Eternal Fire,#21,#21,Stage 1,21452,Kvem,Ukraine,Fabre
+9304,PGL Major Singapore 2026 Stage 2,11251,Eternal Fire,#21,#21,Stage 1,22361,jottAAA,Türkiye,Fabre
+9304,PGL Major Singapore 2026 Stage 2,4411,Ninjas in Pyjamas,#22,#16,Stage 1,10994,stavn,Denmark,Xizt
+9304,PGL Major Singapore 2026 Stage 2,4411,Ninjas in Pyjamas,#22,#16,Stage 1,14148,sjuush,Denmark,Xizt
+9304,PGL Major Singapore 2026 Stage 2,4411,Ninjas in Pyjamas,#22,#16,Stage 1,19899,Krimbo,Germany,Xizt
+9304,PGL Major Singapore 2026 Stage 2,4411,Ninjas in Pyjamas,#22,#16,Stage 1,20878,adamb,Sweden,Xizt
+9304,PGL Major Singapore 2026 Stage 2,4411,Ninjas in Pyjamas,#22,#16,Stage 1,23372,xKacpersky,Poland,Xizt
+9304,PGL Major Singapore 2026 Stage 2,8474,100 Thieves,#33,#18,Stage 1,7592,device,Denmark,gla1ve
+9304,PGL Major Singapore 2026 Stage 2,8474,100 Thieves,#33,#18,Stage 1,8183,rain,Norway,gla1ve
+9304,PGL Major Singapore 2026 Stage 2,8474,100 Thieves,#33,#18,Stage 1,21816,Gizmy,United Kingdom,gla1ve
+9304,PGL Major Singapore 2026 Stage 2,8474,100 Thieves,#33,#18,Stage 1,22695,sirah,Denmark,gla1ve
+9304,PGL Major Singapore 2026 Stage 2,8474,100 Thieves,#33,#18,Stage 1,23397,poiii,Sweden,gla1ve
+9304,PGL Major Singapore 2026 Stage 2,8840,Lynn Vision,#47,#43,Stage 1,16551,Westmelon,China,GUM
+9304,PGL Major Singapore 2026 Stage 2,8840,Lynn Vision,#47,#43,Stage 1,18744,z4KR,China,GUM
+9304,PGL Major Singapore 2026 Stage 2,8840,Lynn Vision,#47,#43,Stage 1,20254,Starry,China,GUM
+9304,PGL Major Singapore 2026 Stage 2,8840,Lynn Vision,#47,#43,Stage 1,22922,EmiliaQAQ,China,GUM
+9304,PGL Major Singapore 2026 Stage 2,8840,Lynn Vision,#47,#43,Stage 1,23100,C4LLM3SU3,China,GUM
+9304,PGL Major Singapore 2026 Stage 2,9455,Imperial,#51,#32,Stage 1,10566,chelo,Brazil,tacitus
+9304,PGL Major Singapore 2026 Stage 2,9455,Imperial,#51,#32,Stage 1,12822,VINI,Brazil,tacitus
+9304,PGL Major Singapore 2026 Stage 2,9455,Imperial,#51,#32,Stage 1,20183,decenty,Brazil,tacitus
+9304,PGL Major Singapore 2026 Stage 2,9455,Imperial,#51,#32,Stage 1,22564,noway,Brazil,tacitus
+9304,PGL Major Singapore 2026 Stage 2,9455,Imperial,#51,#32,Stage 1,22965,saadzin,Brazil,tacitus
+9304,PGL Major Singapore 2026 Stage 2,12774,FlyQuest,#61,#34,Stage 1,4679,jks,Australia,AZR
+9304,PGL Major Singapore 2026 Stage 2,12774,FlyQuest,#61,#34,Stage 1,11139,aliStair,Australia,AZR
+9304,PGL Major Singapore 2026 Stage 2,12774,FlyQuest,#61,#34,Stage 1,11140,INS,Australia,AZR
+9304,PGL Major Singapore 2026 Stage 2,12774,FlyQuest,#61,#34,Stage 1,17384,Vexite,Australia,AZR
+9304,PGL Major Singapore 2026 Stage 2,12774,FlyQuest,#61,#34,Stage 1,18214,nettik,New Zealand,AZR
+8302,PGL Major Singapore 2026,8297,FURIA,#1,#2,VRS (Americas),2023,FalleN,Brazil,sidde
+8302,PGL Major Singapore 2026,8297,FURIA,#1,#2,VRS (Americas),12553,yuurih,Brazil,sidde
+8302,PGL Major Singapore 2026,8297,FURIA,#1,#2,VRS (Americas),13915,YEKINDAR,Latvia,sidde
+8302,PGL Major Singapore 2026,8297,FURIA,#1,#2,VRS (Americas),15631,KSCERATO,Brazil,sidde
+8302,PGL Major Singapore 2026,8297,FURIA,#1,#2,VRS (Americas),24144,molodoy,Kazakhstan,sidde
+8302,PGL Major Singapore 2026,4494,MOUZ,#2,#1,VRS (Europe),18072,torzsi,Hungary,sycrone
+8302,PGL Major Singapore 2026,4494,MOUZ,#2,#1,VRS (Europe),18221,Spinx,Israel,sycrone
+8302,PGL Major Singapore 2026,4494,MOUZ,#2,#1,VRS (Europe),20312,xertioN,Israel,sycrone
+8302,PGL Major Singapore 2026,4494,MOUZ,#2,#1,VRS (Europe),22279,PR,Czech Republic,sycrone
+8302,PGL Major Singapore 2026,4494,MOUZ,#2,#1,VRS (Europe),24457,xelex,Hungary,sycrone
+8302,PGL Major Singapore 2026,7020,Spirit,#3,#4,VRS (Europe),16920,sh1ro,Russia,hally
+8302,PGL Major Singapore 2026,7020,Spirit,#3,#4,VRS (Europe),18317,magixx,Russia,hally
+8302,PGL Major Singapore 2026,7020,Spirit,#3,#4,VRS (Europe),19808,tN1R,Belarus,hally
+8302,PGL Major Singapore 2026,7020,Spirit,#3,#4,VRS (Europe),20423,zont1x,Ukraine,hally
+8302,PGL Major Singapore 2026,7020,Spirit,#3,#4,VRS (Europe),21167,donk,Russia,hally
+8302,PGL Major Singapore 2026,9565,Vitality,#4,#3,VRS (Europe),7322,apEX,France,XTQZZZ
+8302,PGL Major Singapore 2026,9565,Vitality,#4,#3,VRS (Europe),11816,ropz,Estonia,XTQZZZ
+8302,PGL Major Singapore 2026,9565,Vitality,#4,#3,VRS (Europe),11893,ZywOo,France,XTQZZZ
+8302,PGL Major Singapore 2026,9565,Vitality,#4,#3,VRS (Europe),16693,flameZ,Israel,XTQZZZ
+8302,PGL Major Singapore 2026,9565,Vitality,#4,#3,VRS (Europe),18462,mezii,United Kingdom,XTQZZZ
+8302,PGL Major Singapore 2026,11283,Falcons,#5,#8,VRS (Europe),429,karrigan,Denmark,zonic
+8302,PGL Major Singapore 2026,11283,Falcons,#5,#8,VRS (Europe),3741,NiKo,Bosnia and Herzegovina,zonic
+8302,PGL Major Singapore 2026,11283,Falcons,#5,#8,VRS (Europe),12018,TeSeS,Denmark,zonic
+8302,PGL Major Singapore 2026,11283,Falcons,#5,#8,VRS (Europe),19230,m0NESY,Russia,zonic
+8302,PGL Major Singapore 2026,11283,Falcons,#5,#8,VRS (Europe),24177,kyousuke,Russia,zonic
+8302,PGL Major Singapore 2026,11861,Aurora,#6,#6,VRS (Europe),7938,XANTARES,Türkiye,ash
+8302,PGL Major Singapore 2026,11861,Aurora,#6,#6,VRS (Europe),8574,woxic,Türkiye,ash
+8302,PGL Major Singapore 2026,11861,Aurora,#6,#6,VRS (Europe),18850,Jimpphat,Finland,ash
+8302,PGL Major Singapore 2026,11861,Aurora,#6,#6,VRS (Europe),19677,kyxsan,North Macedonia,ash
+8302,PGL Major Singapore 2026,11861,Aurora,#6,#6,VRS (Europe),21243,Wicadia,Türkiye,ash
+8302,PGL Major Singapore 2026,12394,BETBOOM,#7,#5,VRS (Europe),11840,Boombl4,Russia,Fierce
+8302,PGL Major Singapore 2026,12394,BETBOOM,#7,#5,VRS (Europe),15662,zorte,Russia,Fierce
+8302,PGL Major Singapore 2026,12394,BETBOOM,#7,#5,VRS (Europe),18506,S1ren,Russia,Fierce
+8302,PGL Major Singapore 2026,12394,BETBOOM,#7,#5,VRS (Europe),20357,d1Ledez,Russia,Fierce
+8302,PGL Major Singapore 2026,12394,BETBOOM,#7,#5,VRS (Europe),21667,Magnojez,Russia,Fierce
+8302,PGL Major Singapore 2026,4608,Natus Vincere,#8,#7,Stage 2,9816,Aleksib,Finland,B1ad3
+8302,PGL Major Singapore 2026,4608,Natus Vincere,#8,#7,Stage 2,14759,iM,Romania,B1ad3
+8302,PGL Major Singapore 2026,4608,Natus Vincere,#8,#7,Stage 2,18987,b1t,Ukraine,B1ad3
+8302,PGL Major Singapore 2026,4608,Natus Vincere,#8,#7,Stage 2,20127,w0nderful,Ukraine,B1ad3
+8302,PGL Major Singapore 2026,4608,Natus Vincere,#8,#7,Stage 2,22673,makazze,Kosovo,B1ad3
+8302,PGL Major Singapore 2026,7969,Nemiga,#10,#12,Stage 2,19920,KaiR0N-,Russia,boX
+8302,PGL Major Singapore 2026,7969,Nemiga,#10,#12,Stage 2,20387,Xant3r,Russia,boX
+8302,PGL Major Singapore 2026,7969,Nemiga,#10,#12,Stage 2,22864,robo,Russia,boX
+8302,PGL Major Singapore 2026,7969,Nemiga,#10,#12,Stage 2,23317,khaN,Kazakhstan,boX
+8302,PGL Major Singapore 2026,7969,Nemiga,#10,#12,Stage 2,23319,syph0,Kazakhstan,boX
+8302,PGL Major Singapore 2026,13286,FUT,#11,#10,Stage 2,19164,SunPayus,Spain,coolio
+8302,PGL Major Singapore 2026,13286,FUT,#11,#10,Stage 2,19187,xfl0ud,Türkiye,coolio
+8302,PGL Major Singapore 2026,13286,FUT,#11,#10,Stage 2,20584,dem0n,Ukraine,coolio
+8302,PGL Major Singapore 2026,13286,FUT,#11,#10,Stage 2,22203,Krabeni,Kosovo,coolio
+8302,PGL Major Singapore 2026,13286,FUT,#11,#10,Stage 2,23553,dziugss,Lithuania,coolio
+8302,PGL Major Singapore 2026,5995,G2,#12,#11,Stage 2,3972,huNter-,Bosnia and Herzegovina,sAw
+8302,PGL Major Singapore 2026,5995,G2,#12,#11,Stage 2,9436,NertZ,Israel,sAw
+8302,PGL Major Singapore 2026,5995,G2,#12,#11,Stage 2,20425,r1nkle,Ukraine,sAw
+8302,PGL Major Singapore 2026,5995,G2,#12,#11,Stage 2,20447,HeavyGod,Israel,sAw
+8302,PGL Major Singapore 2026,5995,G2,#12,#11,Stage 2,21062,MATYS,Slovakia,sAw
+8302,PGL Major Singapore 2026,12468,Legacy,#14,#16,VRS (Americas),12521,arT,Brazil,adrrr
+8302,PGL Major Singapore 2026,12468,Legacy,#14,#16,VRS (Americas),15698,dumau,Brazil,adrrr
+8302,PGL Major Singapore 2026,12468,Legacy,#14,#16,VRS (Americas),19045,latto,Brazil,adrrr
+8302,PGL Major Singapore 2026,12468,Legacy,#14,#16,VRS (Americas),19869,try,Argentina,adrrr
+8302,PGL Major Singapore 2026,12468,Legacy,#14,#16,VRS (Americas),22182,ksloks,Brazil,adrrr
+8302,PGL Major Singapore 2026,10621,1win,#15,#13,Stage 2,16555,Ax1Le,Russia,groove
+8302,PGL Major Singapore 2026,10621,1win,#15,#13,Stage 2,16921,nafany,Russia,groove
+8302,PGL Major Singapore 2026,10621,1win,#15,#13,Stage 2,19235,BELCHONOKK,Russia,groove
+8302,PGL Major Singapore 2026,10621,1win,#15,#13,Stage 2,20101,fame,Russia,groove
+8302,PGL Major Singapore 2026,10621,1win,#15,#13,Stage 2,21348,ArtFr0st,Russia,groove
+8302,PGL Major Singapore 2026,4411,Ninjas in Pyjamas,#18,#14,Stage 2,10994,stavn,Denmark,Xizt
+8302,PGL Major Singapore 2026,4411,Ninjas in Pyjamas,#18,#14,Stage 2,14148,sjuush,Denmark,Xizt
+8302,PGL Major Singapore 2026,4411,Ninjas in Pyjamas,#18,#14,Stage 2,19899,Krimbo,Germany,Xizt
+8302,PGL Major Singapore 2026,4411,Ninjas in Pyjamas,#18,#14,Stage 2,20878,adamb,Sweden,Xizt
+8302,PGL Major Singapore 2026,4411,Ninjas in Pyjamas,#18,#14,Stage 2,23372,xKacpersky,Poland,Xizt
+8302,PGL Major Singapore 2026,6665,Astralis,#21,#17,Stage 2,16726,phzy,Sweden,NEO
+8302,PGL Major Singapore 2026,6665,Astralis,#21,#17,Stage 2,16820,siuhy,Poland,NEO
+8302,PGL Major Singapore 2026,6665,Astralis,#21,#17,Stage 2,20304,Staehr,Denmark,NEO
+8302,PGL Major Singapore 2026,6665,Astralis,#21,#17,Stage 2,20417,Anlelele,Vietnam,NEO
+8302,PGL Major Singapore 2026,6665,Astralis,#21,#17,Stage 2,21217,ryu,Lithuania,NEO
+8302,PGL Major Singapore 2026,8474,100 Thieves,#24,#18,Stage 2,7592,device,Denmark,gla1ve
+8302,PGL Major Singapore 2026,8474,100 Thieves,#24,#18,Stage 2,8183,rain,Norway,gla1ve
+8302,PGL Major Singapore 2026,8474,100 Thieves,#24,#18,Stage 2,21816,Gizmy,United Kingdom,gla1ve
+8302,PGL Major Singapore 2026,8474,100 Thieves,#24,#18,Stage 2,22695,sirah,Denmark,gla1ve
+8302,PGL Major Singapore 2026,8474,100 Thieves,#24,#18,Stage 2,23397,poiii,Sweden,gla1ve
