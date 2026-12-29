@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PGL Major 2026 analysis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* CS2 colours: dark gunmetal, CT blue, T gold */
+:root {
+  --bg: #0e1318;
+  --panel: #161e25;
+  --line: #26323d;
+  --ink: #e8ecef;
+  --soft: #93a1ad;
+  --ct: #5b8ee0;
+  --t: #e3a33b;
+  --red: #e05a4f;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 80px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 Barlow, system-ui, sans-serif; overflow-x: clip; }
+h1, h2, h3 { font-family: "Barlow Condensed", Barlow, sans-serif; font-weight: 700; line-height: 1.05; margin: 0; }
+h1 { font-size: clamp(36px, 6vw, 64px); }
+h2 { font-size: clamp(28px, 4vw, 44px); margin-bottom: 8px; }
+h3 { font-size: clamp(22px, 2.6vw, 28px); margin-bottom: 4px; }
+p { margin: 0 0 10px; max-width: 70ch; }
+code { font-size: 15px; color: var(--t); overflow-wrap: anywhere; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 max(4vw, 16px); }
+.ct { color: var(--ct); }
+.t { color: var(--t); }
+
+/* header */
+header { padding: clamp(32px, 6vw, 72px) 0 0; background: linear-gradient(180deg, #17222c 0%, var(--bg) 100%); border-bottom: 1px solid var(--line); }
+header p { color: var(--soft); font-size: 19px; margin-top: 14px; }
+.sides { display: flex; height: 6px; margin-top: 28px; }
+.sides span:first-child { flex: 1; background: var(--ct); }
+.sides span:last-child { flex: 1; background: var(--t); }
+nav { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+nav .wrap { display: flex; gap: 6px; padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; }
+nav a { padding: 11px 20px; border-radius: 4px; font: 600 18px "Barlow Condensed", sans-serif; text-transform: none; text-decoration: none; color: var(--soft); }
+nav a:hover { color: var(--ink); }
+nav a[aria-current=page] { background: var(--t); color: #1a1205; }
+nav a:focus-visible { outline: 3px solid var(--ct); outline-offset: 2px; }
+.tab[hidden] { display: none; }
+
+/* sections */
+section { padding: clamp(36px, 6vw, 72px) 0; border-bottom: 1px solid var(--line); }
+.lead { font-size: 20px; color: var(--soft); }
+.ask { font-size: 19px; font-weight: 500; max-width: 60ch; margin-bottom: 12px; }
+.ask b { display: block; color: var(--t); font-size: 14px; font-weight: 600; margin-bottom: 2px; }
+.qlist { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 8px 48px; margin-top: 20px; }
+.qlist h3 { margin: 10px 0 4px; }
+.qlist ol { margin: 0; padding-left: 26px; }
+.qlist li::marker { color: var(--t); font-weight: 600; }
+
+/* data model */
+.erd { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 16px; margin-top: 20px; overflow-x: auto; }
+.erd svg { min-width: 860px; }
+.mapper { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(40px, 0.7fr) minmax(0, 1fr); margin-top: 24px; }
+.mapper svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.mapper .col { display: flex; flex-direction: column; gap: 10px; }
+.mapper .col h3 { font-size: 20px; color: var(--soft); margin-bottom: 4px; }
+.box { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 8px 12px; font-size: 15px; cursor: default; transition: border-color .15s; }
+.box small { display: block; color: var(--soft); font-size: 13px; }
+.box.on { border-color: var(--t); }
+.mapper path { fill: none; stroke: #3a4a58; stroke-width: 2; }
+.mapper path.on { stroke: var(--t); stroke-width: 3; }
+@media (prefers-reduced-motion: reduce) { .box { transition: none; } }
+.figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 28px; }
+.fig { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 20px; }
+.fig b { display: block; font: 700 clamp(40px, 5vw, 60px)/1 "Barlow Condensed", sans-serif; }
+.fig span { color: var(--soft); font-size: 15px; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 40px 56px; margin-top: 28px; }
+
+/* bars */
+.rows { margin-top: 14px; }
+.row { display: grid; grid-template-columns: minmax(0, 10em) minmax(0, 1fr) 4.4em; gap: 12px; align-items: center; padding: 6px 0; }
+.row .track { height: 22px; background: #1d2730; border-radius: 3px; overflow: hidden; display: flex; }
+.row .bar { height: 100%; background: var(--soft); }
+.row .bar.gold { background: var(--t); }
+.row .bar.blue { background: var(--ct); }
+.row .val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.split .track span { display: flex; align-items: center; padding: 0 8px; font-size: 13px; font-weight: 600; color: #0e1318; white-space: nowrap; }
+.note { color: var(--soft); font-size: 15px; margin-top: 10px; }
+
+/* tables */
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; margin-top: 14px; font-size: 16px; }
+th, td { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--soft); font-weight: 500; font-size: 14px; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+td.id { font-weight: 600; color: var(--t); white-space: nowrap; }
+.flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 18px; }
+.flow span { background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; font-weight: 600; }
+.flow i { color: var(--t); font-style: normal; font-size: 20px; }
+ul { margin: 8px 0 0; padding-left: 20px; }
+li { margin-bottom: 6px; max-width: 70ch; }
+footer { padding: 28px 0 40px; color: var(--soft); font-size: 15px; }
+
+@media (max-width: 600px) {
+  table { font-size: 14px; }
+  .row { grid-template-columns: minmax(0, 7.5em) minmax(0, 1fr) 3.8em; }
+  .stack thead { display: none; }
+  .stack tr { display: grid; padding-block: 10px; border-bottom: 1px solid var(--line); }
+  .stack td { display: flow-root; border: 0; padding: 3px 0; padding-inline-start: 8em; text-align: start; }
+  .stack td::before { content: attr(data-l); float: inline-start; width: 7.5em; margin-inline-start: -8em; color: var(--soft); }
+}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Does money win rounds?</h1>
+    <p>CS2 · PGL Major Singapore 2026 · all 3 stages, 107 matches, 4,511 rounds.<br>Data from HLTV, cleaned and analysed with PostgreSQL.</p>
+  </div>
+  <div class="sides"><span></span><span></span></div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#results" id="tab-results">Results</a>
+    <a href="#model" id="tab-model">Data model</a>
+    <a href="#issues" id="tab-issues">Data issues</a>
+  </div>
+</nav>
+
+<!-- ================= RESULTS ================= -->
+<main id="page-results" class="tab">
+
+  <section>
+    <div class="wrap">
+      <h2>What I wanted to find out</h2>
+      <p class="lead">In CS2 teams buy weapons and armor every round with the money they earned. The main question: how much does the money spent decide who wins the round?</p>
+      <div class="qlist">
+        <div>
+          <h3>Main topic: does money win rounds?</h3>
+          <ol>
+            <li>How often does the team with the more expensive equipment win the round?</li>
+            <li>Does a bigger money difference mean a higher chance to win?</li>
+            <li>What is the win rate for each buy type?</li>
+            <li>How often do eco rounds win, and which teams won the most?</li>
+            <li>Does the team that wins the pistol round also win the next rounds?</li>
+            <li>Is there a difference between CT and T side?</li>
+          </ol>
+        </div>
+        <div>
+          <h3>The tournament</h3>
+          <ol start="7">
+            <li>Who were the best players?</li>
+            <li>What share of their matches did each team win?</li>
+            <li>Which maps were picked and banned the most?</li>
+            <li>How much prize money did each team win?</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="ask"><b>Question 1</b>How often does the team with the more expensive equipment win the round?</p>
+      <h2>The richer team wins <span class="t">64%</span> of rounds</h2>
+      <p class="lead">With a $20k+ advantage it wins 91%. But when both teams have a full buy, it is a coin flip.</p>
+      <div class="figs">
+        <div class="fig"><b>4,312</b><span>rounds where one team had more expensive equipment (rounds 1–24)</span></div>
+        <div class="fig"><b class="t">63.5%</b><span>won by the team with more expensive equipment</span></div>
+        <div class="fig"><b>4.3%</b><span>of eco rounds won against a full buy</span></div>
+        <div class="fig"><b class="ct">82.5%</b><span>of pistol round winners also win the next round</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two">
+      <div>
+        <p class="ask"><b>Question 2</b>Does a bigger money difference mean a higher chance to win?</p>
+        <h3>A small difference means almost nothing</h3>
+        <div class="rows" id="q2"></div>
+        <p class="note">Win rate of the richer team. Under $5k difference it is almost random (52%).</p>
+      </div>
+      <div>
+        <p class="ask"><b>Question 3</b>What is the win rate for each buy type?</p>
+        <h3>A full buy beats almost everything</h3>
+        <div class="rows" id="q3"></div>
+        <p class="note">A force buy wins 1 in 4 rounds against a full buy, an eco only 1 in 23. Pistol rounds not counted.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two">
+      <div>
+        <p class="ask"><b>Question 5</b>Does the team that wins the pistol round also win the next rounds?</p>
+        <h3>The pistol round decides the start of the half</h3>
+        <div class="rows" id="q5"></div>
+        <p class="note">412 pistol rounds (round 1 and 13). The loser usually has no money for the next round.</p>
+      </div>
+      <div>
+        <p class="ask"><b>Question 4</b>How often do eco rounds win, and which teams won the most?</p>
+        <h3>Only 20 of 460 ecos won</h3>
+        <div class="scroll">
+          <table class="stack">
+            <thead><tr><th>Team</th><th class="n">Eco rounds</th><th class="n">Eco wins</th></tr></thead>
+            <tbody id="q4"></tbody>
+          </table>
+        </div>
+        <p class="note">Eco (pistols only) against a full buy. Teams with the most eco wins.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two">
+      <div>
+        <p class="ask"><b>Question 6</b>Is there a difference between CT and T side?</p>
+        <h3><span class="ct">CT</span> wins more on 6 of 7 maps</h3>
+        <div class="rows split" id="q6"></div>
+        <p class="note">Share of rounds won by each side, all rounds. Overall CT 53.6%. Anubis is the only T-sided map.</p>
+      </div>
+      <div>
+        <p class="ask"><b>Question 9</b>Which maps were picked and banned the most?</p>
+        <h3>Dust2 picked most, Anubis banned most</h3>
+        <div class="scroll">
+          <table class="stack">
+            <thead><tr><th>Map</th><th class="n">Picked</th><th class="n">Banned</th><th class="n">Left over</th></tr></thead>
+            <tbody id="q9"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2><span class="t">FURIA</span> won the Major without losing a match</h2>
+      <p class="lead">6–0 in matches, 3–1 against Natus Vincere in the grand final, $500k prize money.</p>
+      <div class="two">
+        <div>
+          <p class="ask"><b>Question 7</b>Who were the best players?</p>
+          <div class="scroll">
+            <table class="stack">
+              <thead><tr><th>Player</th><th class="n">Maps</th><th class="n">Rating</th><th class="n">ADR</th><th class="n">K–D</th></tr></thead>
+              <tbody id="q7"></tbody>
+            </table>
+          </div>
+          <p class="note">Average rating, players with at least 5 maps.</p>
+        </div>
+        <div>
+          <p class="ask"><b>Question 8</b>What share of their matches did each team win?</p>
+          <div class="rows" id="q8"></div>
+          <p class="note">Matches won ÷ matches played, top 10 teams. In brackets: wins–losses. Teams that started in a later stage played fewer matches.</p>
+        </div>
+      </div>
+      <p class="ask" style="margin-top:40px"><b>Question 10</b>How much prize money did each team win?</p>
+      <div class="rows" id="q10"></div>
+      <p class="note">Total over all stages, top 8 teams.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h3>Limits</h3>
+      <ul>
+        <li>The data is from one tournament, so the results describe this Major, not CS2 in general.</li>
+        <li>Overtime rounds (148) have no equipment value on HLTV, so the money questions use only rounds 1–24.</li>
+        <li>HLTV has no "eco" label. An eco round here is a pistols-only buy outside rounds 1 and 13.</li>
+      </ul>
+      <p class="note">Questions: <code>docs/02-business-questions.md</code> · queries: <code>analysis/queries/analysis.sql</code></p>
+    </div>
+  </section>
+</main>
+
+<!-- ================= DATA MODEL ================= -->
+<main id="page-model" class="tab" hidden>
+
+  <section>
+    <div class="wrap">
+      <h2>From flat CSV files to <span class="t">11</span> linked tables</h2>
+      <p class="lead">The data goes through 3 schemas: <code>raw</code> (text, as scraped), <code>staging</code> (right types, problems fixed) and <code>core</code> (normalized tables with primary and foreign keys). The analysis runs on the clean data.</p>
+      <div class="flow">
+        <span>raw · 8 tables</span><i>→</i><span>staging · 8 tables</span><i>→</i><span>core · 11 tables</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h3>Core tables</h3>
+      <p class="note">Every line is a foreign key. Team and map names are stored only once, other tables use their ids. All columns are shown, the same as in <code>sql/06_create_core_tables.sql</code>.</p>
+      <div class="erd">
+<div id="erd" translate="no"><p class="note">Loading the diagram…</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h3>Which tables go where</h3>
+      <p class="note">Every staging table has the same name as its raw table. Point at a table to see where its data goes.</p>
+      <div class="mapper" id="mapper">
+        <svg id="mapper-lines"></svg>
+        <div class="col" id="map-src"><h3>raw → staging</h3></div>
+        <div></div>
+        <div class="col" id="map-dst"><h3>core</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h3>How each core table is filled</h3>
+      <div class="scroll">
+        <table class="stack">
+          <thead><tr><th>Core table</th><th>From staging</th><th>What changes</th></tr></thead>
+          <tbody id="map-how"></tbody>
+        </table>
+      </div>
+      <p class="note">Tables: <code>sql/06_create_core_tables.sql</code> · loading: <code>sql/07_load_core.sql</code></p>
+    </div>
+  </section>
+</main>
+
+<!-- ================= ISSUES ================= -->
+<main id="page-issues" class="tab" hidden>
+
+  <section>
+    <div class="wrap">
+      <h2><span class="t">12</span> problems found in the raw data</h2>
+      <p class="lead">I loaded the CSV files as text into a <code>raw</code> schema, checked every table with SQL, and fixed the problems while loading <code>staging</code>.</p>
+      <div class="figs">
+        <div class="fig"><b>8</b><span>tables checked</span></div>
+        <div class="fig"><b class="t">12</b><span>problems found and fixed</span></div>
+        <div class="fig"><b>160</b><span>players after cleaning (157 + 3 added)</span></div>
+        <div class="fig"><b>107</b><span>matches after removing duplicates</span></div>
+      </div>
+      <div class="flow">
+        <span>HLTV pages</span><i>→</i><span>CSV files</span><i>→</i><span>raw</span><i>→</i><span>staging</span><i>→</i><span>core</span><i>→</i><span>analysis</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h3>Problems and fixes</h3>
+      <div class="scroll">
+        <table class="stack">
+          <thead><tr><th>ID</th><th>Table</th><th>Problem</th><th class="n">Rows</th><th>Fix</th></tr></thead>
+          <tbody id="issues-list"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h3>Other tables: no errors, but things to remember</h3>
+      <div class="scroll">
+        <table class="stack">
+          <thead><tr><th>Table</th><th class="n">Rows</th><th>Note</th></tr></thead>
+          <tbody id="notes"></tbody>
+        </table>
+      </div>
+      <p class="note">Also checked: no duplicates, every played map has 10 players and the right number of rounds, every row belongs to an existing match or map.</p>
+      <p class="note">Profiling: <code>profiling/scripts/</code> · cleaning: <code>sql/05_load_staging.sql</code> · report: <code>docs/05-data-profiling-report.md</code></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Data: HLTV.org, PGL Major Singapore 2026 (events 9303, 9304, 8302).</div>
+</footer>
+
+<!-- draws the table diagram (needs internet) -->
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+
+<script>
+{
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  // bar rows: [label, value, text, colour]
+  const bars = (id, list, max) => {
+    document.getElementById(id).innerHTML = list.map(([label, value, text, colour]) =>
+      `<div class="row"><span>${esc(label)}</span><div class="track"><div class="bar ${colour || ''}" style="width:${(100 * value / max).toFixed(1)}%"></div></div><span class="val">${esc(text)}</span></div>`
+    ).join('');
+  };
+
+  // table rows: columns from numFrom on are numbers
+  const rows = (id, list, numFrom) => {
+    document.getElementById(id).innerHTML = list.map(r =>
+      '<tr>' + r.map((c, i) => `<td class="${i === 0 ? 'id' : (i >= numFrom ? 'n' : '')}">${esc(c)}</td>`).join('') + '</tr>'
+    ).join('');
+  };
+
+  bars('q2', [
+    ['$0–5k', 52.0, '52.0%'],
+    ['$5–10k', 58.5, '58.5%'],
+    ['$10–20k', 75.5, '75.5%'],
+    ['$20k+', 91.4, '91.4%', 'gold']
+  ], 100);
+
+  bars('q3', [
+    ['Full vs eco', 95.7, '95.7%', 'gold'],
+    ['Full vs force', 74.4, '74.4%', 'gold'],
+    ['Full vs full', 50.0, '50.0%'],
+    ['Force vs full', 25.6, '25.6%'],
+    ['Eco vs full', 4.3, '4.3%']
+  ], 100);
+
+  bars('q5', [
+    ['Next round', 82.5, '82.5%', 'blue'],
+    ['Next two rounds', 56.8, '56.8%', 'blue']
+  ], 100);
+
+  rows('q4', [
+    ['Ninjas in Pyjamas', 27, 3],
+    ['Natus Vincere', 27, 3],
+    ['FUT', 10, 2],
+    ['FlyQuest', 18, 2],
+    ['Nemiga', 25, 2]
+  ], 1);
+
+  // CT / T split bars
+  const maps = [['Mirage', 58.8], ['Nuke', 57.8], ['Inferno', 54.3], ['Ancient', 53.3], ['Dust2', 51.0], ['Cache', 50.8], ['Anubis', 46.9]];
+  document.getElementById('q6').innerHTML = maps.map(([name, ct]) =>
+    `<div class="row"><span>${esc(name)}</span><div class="track"><span style="width:${ct}%;background:var(--ct)">CT ${ct}%</span><span style="width:${(100 - ct).toFixed(1)}%;background:var(--t)">T ${(100 - ct).toFixed(1)}%</span></div><span class="val"></span></div>`
+  ).join('');
+
+  rows('q9', [
+    ['Dust2', 32, 57, 18],
+    ['Ancient', 25, 67, 15],
+    ['Mirage', 22, 61, 24],
+    ['Cache', 21, 73, 13],
+    ['Inferno', 17, 76, 14],
+    ['Nuke', 11, 80, 16],
+    ['Anubis', 8, 92, 7]
+  ], 1);
+
+  rows('q7', [
+    ['molodoy', 16, '1.54', '92.8', '310–179'],
+    ['ZywOo', 12, '1.47', '90.1', '250–171'],
+    ['m0NESY', 10, '1.43', '85.9', '202–133'],
+    ['KSCERATO', 16, '1.43', '81.5', '249–179'],
+    ['jottAAA', 13, '1.34', '85.6', '218–166'],
+    ['dem0n', 13, '1.32', '81.8', '221–173'],
+    ['HUASOPEEK', 7, '1.31', '85.6', '102–100'],
+    ['donk', 15, '1.30', '89.1', '265–220'],
+    ['dumau', 13, '1.29', '87.6', '244–205'],
+    ['frozen', 6, '1.29', '82.2', '86–67']
+  ], 1);
+
+  bars('q8', [
+    ['FURIA (6–0)', 100, '100%', 'gold'],
+    ['FUT (6–1)', 85.7, '85.7%'],
+    ['G2 (8–2)', 80.0, '80.0%'],
+    ['NiP (9–4)', 69.2, '69.2%'],
+    ['1win (7–4)', 63.6, '63.6%'],
+    ['FlyQuest (5–3)', 62.5, '62.5%'],
+    ['NAVI (8–5)', 61.5, '61.5%'],
+    ['Vitality (3–2)', 60.0, '60.0%'],
+    ['Liquid (4–4)', 50.0, '50.0%'],
+    ['PARIVISION (4–4)', 50.0, '50.0%']
+  ], 100);
+
+  bars('q10', [
+    ['FURIA', 500000, '$500k', 'gold'],
+    ['Natus Vincere', 170000, '$170k'],
+    ['G2', 100000, '$100k'],
+    ['1win', 60000, '$60k'],
+    ['Vitality', 45000, '$45k'],
+    ['FUT', 45000, '$45k'],
+    ['Spirit', 45000, '$45k'],
+    ['NiP', 45000, '$45k']
+  ], 500000);
+
+  rows('issues-list', [
+    ['PL-01', 'players', 'Same player 2 times, nickname written differently (FL1T / fl1t)', 3, 'Keep the nickname used in player_map_stats'],
+    ['PL-02', 'players', 'Country is empty', 4, 'Take the country from event_teams'],
+    ['PL-03', 'players', 'Age without "years" (19 instead of 19 years)', 6, 'Remove " years", store as number'],
+    ['PL-04', 'players', 'Birth date in 3 formats (21.04.2002, 2000-06-15)', 10, 'Convert all formats to DATE'],
+    ['PL-05', 'players', 'apEX, XANTARES and TeSeS missing, but they have stats', 3, 'Add them from event_teams'],
+    ['PL-06', 'players', "Fake real names ('-', 'unknown')", 3, 'Change to NULL'],
+    ['MA-01', 'matches', 'Exact duplicate rows', 2, 'Keep one (DISTINCT)'],
+    ['MA-02', 'matches', 'Team names written differently (FAZE, Faze Clan, 100Thieves)', 6, 'Take the name from event_teams'],
+    ['MA-03', 'matches', 'Winner name written differently (NAVI, NIP, Furia)', 6, 'Get the winner from the score'],
+    ['MA-04', 'matches', 'Winner is the team that lost on score', 3, 'Get the winner from the score'],
+    ['MA-05', 'matches', 'Timestamp in seconds, not milliseconds', 4, 'Multiply by 1000'],
+    ['MA-06', 'matches', 'Match dated 2025 instead of 2026', 1, 'Add 1 year']
+  ], 99);
+  document.querySelectorAll('#issues-list tr').forEach(tr => { tr.cells[3].className = 'n'; });
+
+  rows('notes', [
+    ['match_maps', 243, "35 maps were not played; their score '-' becomes NULL"],
+    ['vetoes', 749, "The 'left over' map has no team, nobody picks it"],
+    ['player_map_stats', 6240, "3 rows per player and map (Both, CT, T), totals use only 'Both'. Values like '17 (11)' are split into 2 columns, a few '-' become NULL"],
+    ['rounds', 4511, '148 overtime rounds have no equipment value on HLTV'],
+    ['event_teams', 240, '16 teams and 80 players in every stage'],
+    ['prizes', 48, 'Teams that go to the next stage get no money in that stage']
+  ], 99);
+  document.querySelectorAll('#notes tr').forEach(tr => { tr.cells[1].className = 'n'; });
+
+  // ---------- data model: mapper ----------
+  // source table (raw -> staging), the core tables it goes to
+  const sources = [
+    ['event_teams', '240 rows', ['events', 'teams', 'event_teams', 'event_players']],
+    ['prizes', '48 rows', ['event_teams']],
+    ['players', '160 rows', ['players']],
+    ['matches', '109 → 107 rows', ['matches', 'teams']],
+    ['match_maps', '243 rows', ['match_maps']],
+    ['vetoes', '749 rows', ['vetoes', 'maps']],
+    ['player_map_stats', '6,240 rows', ['player_map_stats']],
+    ['rounds', '4,511 rows', ['rounds']]
+  ];
+  const targets = [
+    ['events', '3'], ['teams', '32'], ['players', '160'], ['maps', '7'],
+    ['event_teams', '48'], ['event_players', '240'], ['matches', '107'],
+    ['match_maps', '243'], ['vetoes', '749'], ['player_map_stats', '6,240'], ['rounds', '4,511']
+  ];
+  document.getElementById('map-src').insertAdjacentHTML('beforeend', sources.map(([name, info]) =>
+    `<div class="box" data-src="${esc(name)}">${esc(name)}<small>${esc(info)}</small></div>`).join(''));
+  document.getElementById('map-dst').insertAdjacentHTML('beforeend', targets.map(([name, count]) =>
+    `<div class="box" data-dst="${esc(name)}">core.${esc(name)}<small>${esc(count)} rows</small></div>`).join(''));
+
+  const mapper = document.getElementById('mapper');
+  const lines = document.getElementById('mapper-lines');
+  const drawLines = () => {
+    const base = mapper.getBoundingClientRect();
+    if (!base.width) return;
+    let html = '';
+    for (const [name, , goes] of sources) {
+      const a = mapper.querySelector(`[data-src="${name}"]`).getBoundingClientRect();
+      for (const g of goes) {
+        const b = mapper.querySelector(`[data-dst="${g}"]`).getBoundingClientRect();
+        const x1 = a.right - base.left, y1 = a.top + a.height / 2 - base.top;
+        const x2 = b.left - base.left, y2 = b.top + b.height / 2 - base.top;
+        const mid = (x1 + x2) / 2;
+        html += `<path data-from="${name}" data-to="${g}" d="M${x1},${y1} C${mid},${y1} ${mid},${y2} ${x2},${y2}"/>`;
+      }
+    }
+    lines.innerHTML = html;
+  };
+  const mapperObserver = new ResizeObserver(drawLines);
+  mapperObserver.observe(mapper);
+
+  // point at a box: light up its lines and the boxes on the other side
+  mapper.addEventListener('pointerover', e => {
+    const box = e.target.closest('.box');
+    mapper.querySelectorAll('.on').forEach(el => el.classList.remove('on'));
+    if (!box) return;
+    box.classList.add('on');
+    const src = box.dataset.src, dst = box.dataset.dst;
+    lines.querySelectorAll('path').forEach(p => {
+      if (p.dataset.from === src || p.dataset.to === dst) {
+        p.classList.add('on');
+        mapper.querySelector(src ? `[data-dst="${p.dataset.to}"]` : `[data-src="${p.dataset.from}"]`).classList.add('on');
+      }
+    });
+  });
+  mapper.addEventListener('pointerleave', () => mapper.querySelectorAll('.on').forEach(el => el.classList.remove('on')));
+
+  rows('map-how', [
+    ['events', 'event_teams', 'One row per stage (DISTINCT event_id, event_name)'],
+    ['teams', 'event_teams, matches', 'One row per team; the country comes from matches'],
+    ['players', 'players', 'Same columns, already cleaned and with the 3 added players'],
+    ['maps', 'vetoes', 'DISTINCT map names, map_id is created automatically'],
+    ['event_teams', 'event_teams, prizes', 'One row per team per stage, prize columns joined on event_id + team_id'],
+    ['event_players', 'event_teams', 'Only event_id, player_id, team_id: the 5 players of each team'],
+    ['matches', 'matches', 'Team names and countries removed, only team ids stay'],
+    ['match_maps', 'match_maps', "map_name → map_id, picked_by name → team id ('decider' → NULL)"],
+    ['vetoes', 'vetoes', 'team_name → team_id, map_name → map_id'],
+    ['player_map_stats', 'player_map_stats', 'team_name → team_id; map, player and opponent names removed'],
+    ['rounds', 'rounds', "winner_team → team id; 'ctRifleArmorWin' → side 'CT' + buy type 'full buy'"]
+  ], 99);
+
+  // ---------- data model: ERD with mermaid ----------
+  const erdText = `
+erDiagram
+  events ||--o{ event_teams : "has"
+  teams ||--o{ event_teams : "plays in"
+  event_teams ||--o{ event_players : "roster"
+  players ||--o{ event_players : "is in"
+  events ||--o{ matches : "has"
+  teams ||--o{ matches : "team1 / team2 / winner"
+  matches ||--o{ match_maps : "has"
+  maps ||--o{ match_maps : "played on"
+  matches ||--o{ vetoes : "has"
+  maps ||--o{ vetoes : "picked / banned"
+  match_maps ||--o{ player_map_stats : "has"
+  players ||--o{ player_map_stats : "has"
+  match_maps ||--o{ rounds : "has"
+  teams ||--o{ rounds : "wins"
+  teams ||--o{ match_maps : "picks"
+  teams ||--o{ vetoes : "bans / picks"
+  teams ||--o{ player_map_stats : "plays for"
+
+  events {
+    int event_id PK
+    text event_name
+  }
+  teams {
+    int team_id PK
+    text team_name
+    text country
+  }
+  players {
+    int player_id PK
+    text nickname
+    text real_name
+    text country
+    int age
+    date birth_date
+    text current_team
+    text profile_url
+  }
+  maps {
+    int map_id PK
+    text map_name
+  }
+  event_teams {
+    int event_id PK, FK
+    int team_id PK, FK
+    int hltv_rank
+    int vrs_rank
+    text qualified_via
+    text coach
+    text placement
+    int prize_money
+    text next_stage
+  }
+  event_players {
+    int event_id PK, FK
+    int player_id PK, FK
+    int team_id FK
+  }
+  matches {
+    int match_id PK
+    int event_id FK
+    timestamp match_time
+    int best_of
+    text stage_round
+    int team1_id FK
+    int team2_id FK
+    int team1_hltv_rank
+    int team1_vrs_rank
+    int team2_hltv_rank
+    int team2_vrs_rank
+    int team1_maps_won
+    int team2_maps_won
+    int winner_team_id FK
+  }
+  match_maps {
+    int match_id PK, FK
+    int map_number PK
+    int mapstatsid UK
+    int map_id FK
+    int picked_by_team_id FK
+    boolean played
+    int team1_score
+    int team2_score
+    text team1_starting_side
+    int team1_first_half
+    int team2_first_half
+    int team1_second_half
+    int team2_second_half
+    int team1_overtime
+    int team2_overtime
+  }
+  vetoes {
+    int match_id PK, FK
+    int step PK
+    int team_id FK
+    text action
+    int map_id FK
+  }
+  player_map_stats {
+    int mapstatsid PK, FK
+    int player_id PK, FK
+    text side PK
+    int team_id FK
+    int kills
+    int headshots
+    int assists
+    int flash_assists
+    int deaths
+    int traded_deaths
+    int opening_kills
+    int opening_deaths
+    int multi_kill_rounds
+    numeric kast_pct
+    int clutches_won
+    numeric adr
+    numeric round_swing_pct
+    numeric rating
+  }
+  rounds {
+    int mapstatsid PK, FK
+    int round_number PK
+    int winner_team_id FK
+    text outcome
+    text team1_side
+    text team1_buy_type
+    int team1_equipment_value
+    text team2_side
+    text team2_buy_type
+    int team2_equipment_value
+  }
+`;
+
+  let erdDone = false;
+  const drawErd = () => {
+    if (erdDone) return;
+    if (!window.mermaid) { document.getElementById('erd').innerHTML = '<p class="note">The diagram needs an internet connection (it is drawn with Mermaid).</p>'; return; }
+    erdDone = true;
+    mermaid.initialize({
+      startOnLoad: false,
+      theme: 'base',
+      er: { useMaxWidth: true },
+      themeVariables: {
+        fontFamily: 'Barlow, sans-serif',
+        primaryColor: '#1d2730',
+        primaryTextColor: '#e8ecef',
+        primaryBorderColor: '#e3a33b',
+        lineColor: '#5b8ee0',
+        textColor: '#e8ecef',
+        attributeBackgroundColorOdd: '#161e25',
+        attributeBackgroundColorEven: '#1b242c'
+      }
+    });
+    const box = document.getElementById('erd');
+    mermaid.render('erd-svg', erdText)
+      .then(r => { box.innerHTML = r.svg; })
+      .catch(err => { box.innerHTML = '<p class="note">The diagram could not be drawn: ' + esc(err.message || err) + '</p>'; });
+  };
+
+  // ---------- tabs: #results / #model / #issues in the address ----------
+  const tabs = ['results', 'model', 'issues'];
+  const show = () => {
+    const name = tabs.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'results';
+    for (const t of tabs) {
+      document.getElementById('page-' + t).hidden = t !== name;
+      const link = document.getElementById('tab-' + t);
+      if (t === name) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    }
+    if (name === 'model') { drawErd(); drawLines(); }
+  };
+  addEventListener('hashchange', show);
+  show();
+}
+</script>
+</body>
+</html>

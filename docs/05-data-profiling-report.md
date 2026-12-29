@@ -105,7 +105,7 @@ For `match_maps`, `vetoes`, `player_map_stats`, `rounds`, `event_teams` and `pri
 |-------|------|------|
 | match_maps | 243 | 35 maps were not played. Their score is '-', which becomes NULL. |
 | vetoes | 749 | The 'left over' map has no team, because nobody picks it. |
-| player_map_stats | 6240 | Every player has 3 rows per map (Both, CT, T). For totals I use only 'Both'. Some columns have 2 values, like kills_hs '17 (11)', so I split them. kast has a % sign. |
+| player_map_stats | 6240 | Every player has 3 rows per map (Both, CT, T). For totals I use only 'Both'. Some columns have 2 values, like kills_hs '17 (11)', so I split them. kast has a % sign. A few CT/T rows have '-' in kast or adr, these become NULL. |
 | rounds | 4511 | 148 overtime rounds have no equipment value. HLTV doesn't show it for overtime. |
 | event_teams | 240 | 16 teams and 80 players in each stage. |
 | prizes | 48 | Teams that go to the next stage get no prize money in that stage, so the value is empty. |
